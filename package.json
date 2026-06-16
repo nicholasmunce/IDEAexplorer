@@ -9,6 +9,7 @@
   },
   "scripts": {
     "ingest": "node ingest/run.ts",
-    "ingest:ca": "node ingest/run.ts --state CA --year 2017"
+    "ingest:ca": "node ingest/run.ts --state CA --year 2017",
+    "ingest:618": "node ingest/run618.ts --from 2019"
   }
 }
