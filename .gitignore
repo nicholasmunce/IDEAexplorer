@@ -1,0 +1,16 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+.next/
+out/
+
+# Raw, unprocessed source downloads (large; re-fetchable). Normalized data/ IS committed.
+data/raw/
+
+# OS / editor
+.DS_Store
+*.log
+.env
+.env.local

@@ -1,0 +1,14 @@
+{
+  "name": "idea-special-ed-data",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Fetch and visualize federal special-education data (USED / NCES / IDEA Section 618) for a state, for a public audience.",
+  "engines": {
+    "node": ">=23"
+  },
+  "scripts": {
+    "ingest": "node ingest/run.ts",
+    "ingest:ca": "node ingest/run.ts --state CA --year 2017"
+  }
+}

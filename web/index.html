@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Special Education Data Explorer</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <h1>Special Education Data Explorer</h1>
+      <p class="subtitle" id="subtitle">Federal special-education data, made readable.</p>
+    </header>
+
+    <main id="app">
+      <p class="loading">Loading data… run <code>node web/build.ts</code> first.</p>
+    </main>
+
+    <footer class="site-footer">
+      <p>
+        Data: U.S. Department of Education (IDEA Section 618 / OSEP), NCES Common Core of Data,
+        and the Civil Rights Data Collection, via the Urban Institute Education Data Portal.
+        Figures are official published counts; some small values are suppressed for privacy.
+      </p>
+    </footer>
+
+    <script src="site-data.js"></script>
+    <script src="app.js"></script>
+  </body>
+</html>

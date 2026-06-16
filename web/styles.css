@@ -1,0 +1,74 @@
+:root {
+  --ink: #1a2233;
+  --muted: #5b6677;
+  --line: #e3e8ef;
+  --accent: #2b6cb0;
+  --accent-2: #c05621;
+  --bg: #f7f9fc;
+  --card: #ffffff;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  color: var(--ink);
+  background: var(--bg);
+  line-height: 1.5;
+}
+
+.site-header {
+  padding: 2rem 1.5rem 1.25rem;
+  max-width: 920px;
+  margin: 0 auto;
+}
+.site-header h1 { margin: 0 0 0.25rem; font-size: 1.7rem; }
+.subtitle { margin: 0; color: var(--muted); }
+
+main {
+  max-width: 920px;
+  margin: 0 auto;
+  padding: 0 1.5rem 3rem;
+}
+
+.card {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  padding: 1.25rem 1.5rem;
+  margin: 1rem 0;
+}
+.card h2 { margin: 0 0 0.25rem; font-size: 1.15rem; }
+.card .caption { margin: 0 0 1rem; color: var(--muted); font-size: 0.85rem; }
+
+.headline { display: flex; align-items: baseline; gap: 0.75rem; flex-wrap: wrap; }
+.headline .big { font-size: 3rem; font-weight: 700; color: var(--accent); line-height: 1; }
+.headline .big-label { color: var(--muted); }
+
+/* SVG bar rows */
+.bars { width: 100%; }
+.bar-row { display: grid; grid-template-columns: 220px 1fr 90px; align-items: center; gap: 0.6rem; margin: 0.3rem 0; }
+.bar-label { font-size: 0.85rem; text-align: right; color: var(--ink); }
+.bar-track { background: #eef2f7; border-radius: 5px; height: 20px; overflow: hidden; }
+.bar-fill { height: 100%; background: var(--accent); border-radius: 5px; }
+.bar-fill.alt { background: var(--accent-2); }
+.bar-value { font-size: 0.85rem; color: var(--muted); font-variant-numeric: tabular-nums; }
+
+.compare { display: flex; gap: 2rem; flex-wrap: wrap; margin-top: 0.5rem; }
+.compare .stat { flex: 1 1 180px; }
+.compare .stat .num { font-size: 2rem; font-weight: 700; }
+.compare .stat .num.gap { color: var(--accent-2); }
+.compare .stat .lbl { color: var(--muted); font-size: 0.9rem; }
+
+.note { font-size: 0.8rem; color: var(--muted); margin-top: 0.75rem; }
+.loading { color: var(--muted); }
+
+.site-footer {
+  max-width: 920px;
+  margin: 0 auto;
+  padding: 1.5rem;
+  border-top: 1px solid var(--line);
+  color: var(--muted);
+  font-size: 0.8rem;
+}
