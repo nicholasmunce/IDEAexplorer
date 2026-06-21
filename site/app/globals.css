@@ -1,0 +1,120 @@
+:root {
+  --bg: #f7f8fa;
+  --surface: #ffffff;
+  --ink: #14181f;
+  --muted: #5b6472;
+  --line: #e3e7ed;
+  --accent: #2c6fb5;
+  --accent-soft: #dbe8f6;
+  --alt: #4a9b7f;
+  --alt-soft: #d9efe6;
+  --warn: #b5532c;
+  --radius: 12px;
+  --maxw: 960px;
+}
+
+* { box-sizing: border-box; }
+
+html { -webkit-text-size-adjust: 100%; }
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font: 16px/1.55 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+}
+
+a { color: var(--accent); }
+
+.container { max-width: var(--maxw); margin: 0 auto; padding: 0 20px; }
+
+/* ---- Header ---- */
+.site-header {
+  background: var(--surface);
+  border-bottom: 1px solid var(--line);
+}
+.site-header .container {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px 20px;
+  padding-top: 18px;
+  padding-bottom: 18px;
+}
+.site-header h1 { font-size: 20px; margin: 0; letter-spacing: -0.01em; }
+.site-header .tag { color: var(--muted); font-size: 13px; margin: 2px 0 0; }
+.header-select { margin-left: auto; display: flex; align-items: center; gap: 8px; }
+.header-select label { font-size: 13px; color: var(--muted); }
+select {
+  font: inherit;
+  font-size: 15px;
+  padding: 7px 30px 7px 11px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: var(--surface);
+  color: var(--ink);
+  appearance: none;
+  background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 12 12'><path d='M2 4l4 4 4-4' fill='none' stroke='%235b6472' stroke-width='1.6'/></svg>");
+  background-repeat: no-repeat;
+  background-position: right 10px center;
+  cursor: pointer;
+}
+
+/* ---- Page intro ---- */
+.intro { padding: 28px 0 6px; }
+.intro h2 { font-size: 28px; margin: 0 0 4px; letter-spacing: -0.02em; }
+.intro p { color: var(--muted); margin: 0; max-width: 60ch; }
+
+/* ---- Cards ---- */
+main { padding-bottom: 56px; }
+.card {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 20px 22px;
+  margin-top: 18px;
+}
+.card > h3 { font-size: 17px; margin: 0 0 2px; }
+.card .caption { color: var(--muted); font-size: 13px; margin: 0 0 16px; }
+.card .source-note { color: var(--muted); font-size: 12px; margin: 14px 0 0; }
+
+/* ---- Headline stat ---- */
+.headline { display: flex; align-items: baseline; gap: 14px; flex-wrap: wrap; }
+.headline .big { font-size: 42px; font-weight: 700; letter-spacing: -0.02em; line-height: 1; }
+.headline .big-label { color: var(--muted); max-width: 46ch; }
+.delta { font-size: 13px; font-weight: 600; }
+.delta.up { color: var(--alt); }
+.delta.down { color: var(--warn); }
+
+/* ---- Stat grid ---- */
+.stat-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); gap: 14px; }
+.stat { background: var(--bg); border-radius: 10px; padding: 14px 16px; }
+.stat .num { font-size: 26px; font-weight: 700; letter-spacing: -0.01em; }
+.stat .num.gap { color: var(--warn); }
+.stat .lbl { color: var(--muted); font-size: 13px; margin-top: 2px; }
+
+/* ---- Bars ---- */
+.bars { display: flex; flex-direction: column; gap: 8px; }
+.bar-row { display: grid; grid-template-columns: 13rem 1fr auto; align-items: center; gap: 12px; }
+.bar-label { font-size: 13.5px; }
+.bar-track { display: block; background: var(--bg); border-radius: 6px; height: 16px; overflow: hidden; }
+.bar-fill { display: block; height: 100%; background: var(--accent); border-radius: 6px; min-width: 2px; }
+.bar-fill.alt { background: var(--alt); }
+.bar-value { font-variant-numeric: tabular-nums; font-size: 13.5px; color: var(--muted); }
+
+/* ---- Trend (sparkline) ---- */
+.trend { margin-top: 4px; }
+.trend svg { display: block; width: 100%; height: auto; max-width: 360px; color: var(--accent); }
+.trend .cap { color: var(--muted); font-size: 12px; margin-top: 2px; }
+
+/* ---- Two-column section body ---- */
+.split { display: grid; grid-template-columns: 1fr; gap: 22px; }
+@media (min-width: 720px) { .split.cols-2 { grid-template-columns: 1.4fr 1fr; } }
+
+.footer { border-top: 1px solid var(--line); background: var(--surface); }
+.footer .container { padding: 22px 20px; color: var(--muted); font-size: 13px; }
+
+@media (max-width: 560px) {
+  .bar-row { grid-template-columns: 9rem 1fr auto; }
+  .headline .big { font-size: 34px; }
+}

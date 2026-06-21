@@ -36,6 +36,13 @@ export interface NormalizedRecord {
   sex?: "male" | "female" | "total";
   /** Least Restrictive Environment / educational setting (IDEA 618). */
   environment?: string;
+  /**
+   * Collection-specific slice of `metric` when an extra categorical axis exists
+   * beyond disability/race/sex/environment — e.g. the exit reason for Exiting,
+   * or the personnel type for Personnel. Stays a stable slug vocabulary so the
+   * UI can group on it. Undefined when `metric` already fully names the measure.
+   */
+  subgroup?: string;
 
   /** The observed value. null when suppressed or not reported. */
   value: number | null;
@@ -155,4 +162,30 @@ export function resolveState(input: string): { usps: string; fips: string; name:
   const byName = Object.entries(STATES).find(([, v]) => v.name.toLowerCase() === input.toLowerCase());
   if (byName) return { usps: byName[0], ...byName[1] };
   throw new Error(`Unknown state: "${input}". Use a USPS abbreviation (e.g. CA), FIPS (e.g. 6), or full name.`);
+}
+
+export interface StateRef {
+  usps: string;
+  fips: string;
+  name: string;
+}
+
+/** Full-name -> state lookup, for sources (IDEA 618 CSVs) that key on state name. */
+export const STATE_BY_NAME: Record<string, StateRef> = Object.fromEntries(
+  Object.entries(STATES).map(([usps, v]) => [v.name.toLowerCase(), { usps, ...v }]),
+);
+
+/** The 51 jurisdictions we roll into "national": the 50 states + DC. */
+export const ALL_STATE_FIPS: string[] = Object.values(STATES).map((s) => s.fips);
+
+/** The synthetic "state" used for national rollups (sum of {@link ALL_STATE_FIPS}). */
+export const NATIONAL: StateRef = { usps: "US", fips: "US", name: "United States" };
+
+/**
+ * Resolve a state by its full name as printed in federal CSVs. Returns null for
+ * jurisdictions we don't model (outlying areas, BIE, "U.S. and Outlying Areas"),
+ * so callers can cleanly skip them.
+ */
+export function resolveStateByName(name: string): StateRef | null {
+  return STATE_BY_NAME[name.trim().toLowerCase()] ?? null;
 }

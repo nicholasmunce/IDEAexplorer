@@ -72,25 +72,76 @@ sources/*.ts  ──normalize──▶  NormalizedRecord[]  ──aggregate─�
 sex)` state aggregates, summing real values while **counting** (not summing)
 suppressed schools — so the UI can disclose how much is hidden.
 
-## Roadmap
+## Expanded IDEA 618 pipeline (`ingest/run618.ts`)
 
-1. **IDEA 618 ingest** *(next)* — resolve the current child-count &
-   educational-environments CSV URLs from ed.gov, map disability-category and
-   environment columns onto `NormalizedRecord`. Add `sources/idea618.ts` (stub
-   exists) to `run.ts`. The hosts 403 the markdown fetcher, so fetch via the
-   data.gov package API / direct CSV with `curl`-style requests.
-2. **Rates** — join counts to CCD enrollment denominators in the aggregate step.
-3. **Multi-year** — ingest several years per state for trend lines.
-4. **Web app** — read `data/` and render: special-ed share of enrollment,
-   disability-category breakdown, LRE/educational-environment distribution, and
-   equity gaps (e.g. chronic absenteeism / discipline for IDEA vs. all students).
-   Every chart annotated with source, year, and suppression caveats.
-5. **More states** — already supported by the ingest; just run it.
+The original pipeline ingested one slice (child count + LRE) for one state-year.
+The expanded pipeline ingests **every modeled Part B collection, all states +
+national, multiple years**, keyed off a catalog resolved at build time.
+
+```
+lib/catalog.ts ──CKAN──▶ year→CSV URL per collection (not hardcoded)
+sources/idea618/index.ts ─▶ one parser per collection → NormalizedRecord[]
+run618.ts ─▶ download once per (collection, year), parse all states,
+             roll up national, build derived profiles, write a manifest.
+```
+
+Collections modeled (CKAN packages under data.ed.gov): **Child Count &
+Educational Environments, Exiting, Discipline, Personnel, Dispute Resolution.**
+Assessment is catalogued but not yet parsed (its wide, multi-line proficiency
+layout needs its own parser).
+
+### Storage layout — facts vs. derived
+
+Two layers, so the model is reusable *and* the static web app does no joins:
+
+```
+data/618/
+  manifest.json                       catalog, collections, years, provenance
+  facts/<collection>/<year>.json      normalized NormalizedRecords (all states + US), minified
+  derived/national.json               precomputed national profile
+  derived/states/<FIPS>.json          precomputed per-state profile (the web reads this)
+```
+
+- **Facts** are the tidy source of truth (one observation per row). ~50 MB,
+  partitioned by collection/year. Reusable by any consumer; enables recompute
+  without re-fetching. (Future: short keys / columnar to shrink ~3-4×.)
+- **Derived** profiles (~0.4 MB total) are the web-optimized view: headline
+  figures, category/LRE breakdowns, exit/graduation rates, discipline and
+  personnel summaries, and multi-year series — built by `ingest/derive/profile.ts`.
+- **National** ("US") is summed from the 50 states + DC at ingest, not a file row.
+
+### Data caveats learned (verified against live files)
+
+- **Format drift**: legacy child-count files (≤2022-23) populate "Ages 6-21"
+  only for *All Disabilities*; per-category/environment counts live in per-age
+  columns. So the *total-served trend* is correct for every year, but
+  category/LRE *breakdowns* are reliable from the modern layout (2023-24+).
+  Derived breakdowns take the latest year, so they're correct; legacy-year
+  breakdowns are a known gap.
+- Sex columns are absent in some vintages (2019-20) — the parser emits the total
+  regardless and skips the male/female split when missing.
+- Suppression markers `x`/`*` → `suppressed: true`; `-`/blank → not available.
+
+## Roadmap — five chunks of work
+
+1. **Hosting & deployment** — Next.js *static export* to **GitHub Pages** via a
+   GitHub Actions build (repo `basePath`, no SSR).
+2. **Section 618 data expansion & data model** — *foundation, in progress.*
+   Built: catalog resolver, 5 collections, all states + national, 2019-2025,
+   facts + derived + manifest. Remaining: Assessment parser, CCD-enrollment
+   denominators wired into derived (identification rate), legacy-year breakdowns.
+3. **UI for the richer model** — move to Next.js; navigate collection × year ×
+   category off the manifest + derived profiles.
+4. **Trends & benchmarking** — multi-year series + state-vs-national comparison
+   (reads the fact layer).
+5. **Accessibility, trust & shareability** — WCAG AA, methodology/provenance,
+   per-chart CSV/JSON export, deep links, SEO.
+
+Decisions locked with the user: Next.js, GitHub Pages, all-states + national
+coverage, data model first.
 
 ## Open questions
 
-- **Web stack**: Next.js (static export of `data/`) is the leading option for a
-  public, mostly-static site. Decide when the data shape stabilizes.
-- **District/school drill-down** vs. state-only for v1 (data exists for both).
-- **Charting library** (e.g. a lightweight option) and accessibility for a
-  public audience.
+- **District/school drill-down** vs. state-only (LEA files exist in CKAN).
+- **Charting library** (lightweight) and accessibility approach for chunk 3/5.
+- **Fact-layer size**: keep verbose JSON, or compact (short keys / gzip)?

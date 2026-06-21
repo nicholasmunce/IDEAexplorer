@@ -1,0 +1,838 @@
+{
+  "generatedAt": "2026-06-16T14:21:42.432Z",
+  "source": "IDEA Section 618 (U.S. Dept. of Education / OSEP), via data.ed.gov",
+  "yearsRequested": {
+    "from": 2019,
+    "to": null
+  },
+  "collections": [
+    {
+      "id": "child-count-environments",
+      "label": "Child Count & Educational Environments",
+      "about": "Students served under IDEA by disability category and educational setting (LRE), ages 6-21.",
+      "years": [
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ],
+      "packageId": "71ca7d0c-a161-4abe-9e2b-4e68ffb1061a"
+    },
+    {
+      "id": "exiting",
+      "label": "Exiting",
+      "about": "How students ages 14-21 leave special education: graduation, dropout, certificate, max age.",
+      "years": [
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024
+      ],
+      "packageId": "0ca544c4-acc3-4afe-a439-827ffe343747"
+    },
+    {
+      "id": "discipline",
+      "label": "Discipline",
+      "about": "Disciplinary removals of children with disabilities: in/out-of-school suspensions and removals.",
+      "years": [
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024
+      ],
+      "packageId": "f6d89a58-41ad-4b4b-9a39-1d6c1b2a1256"
+    },
+    {
+      "id": "personnel",
+      "label": "Personnel",
+      "about": "Full-time-equivalent special-education teachers, paraprofessionals, and related-services staff.",
+      "years": [
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024
+      ],
+      "packageId": "fc85541b-d729-4722-8622-e814dae86b5b"
+    },
+    {
+      "id": "dispute-resolution",
+      "label": "Dispute Resolution",
+      "about": "State complaints, mediations, and due-process hearings filed under IDEA.",
+      "years": [
+        2019,
+        2020,
+        2021,
+        2022,
+        2023
+      ],
+      "packageId": "19666ae7-6e53-4cb7-8b86-31795955de11"
+    }
+  ],
+  "states": [
+    {
+      "fips": "01",
+      "usps": "AL",
+      "name": "Alabama"
+    },
+    {
+      "fips": "02",
+      "usps": "AK",
+      "name": "Alaska"
+    },
+    {
+      "fips": "04",
+      "usps": "AZ",
+      "name": "Arizona"
+    },
+    {
+      "fips": "05",
+      "usps": "AR",
+      "name": "Arkansas"
+    },
+    {
+      "fips": "06",
+      "usps": "CA",
+      "name": "California"
+    },
+    {
+      "fips": "08",
+      "usps": "CO",
+      "name": "Colorado"
+    },
+    {
+      "fips": "09",
+      "usps": "CT",
+      "name": "Connecticut"
+    },
+    {
+      "fips": "10",
+      "usps": "DE",
+      "name": "Delaware"
+    },
+    {
+      "fips": "11",
+      "usps": "DC",
+      "name": "District of Columbia"
+    },
+    {
+      "fips": "12",
+      "usps": "FL",
+      "name": "Florida"
+    },
+    {
+      "fips": "13",
+      "usps": "GA",
+      "name": "Georgia"
+    },
+    {
+      "fips": "15",
+      "usps": "HI",
+      "name": "Hawaii"
+    },
+    {
+      "fips": "16",
+      "usps": "ID",
+      "name": "Idaho"
+    },
+    {
+      "fips": "17",
+      "usps": "IL",
+      "name": "Illinois"
+    },
+    {
+      "fips": "18",
+      "usps": "IN",
+      "name": "Indiana"
+    },
+    {
+      "fips": "19",
+      "usps": "IA",
+      "name": "Iowa"
+    },
+    {
+      "fips": "20",
+      "usps": "KS",
+      "name": "Kansas"
+    },
+    {
+      "fips": "21",
+      "usps": "KY",
+      "name": "Kentucky"
+    },
+    {
+      "fips": "22",
+      "usps": "LA",
+      "name": "Louisiana"
+    },
+    {
+      "fips": "23",
+      "usps": "ME",
+      "name": "Maine"
+    },
+    {
+      "fips": "24",
+      "usps": "MD",
+      "name": "Maryland"
+    },
+    {
+      "fips": "25",
+      "usps": "MA",
+      "name": "Massachusetts"
+    },
+    {
+      "fips": "26",
+      "usps": "MI",
+      "name": "Michigan"
+    },
+    {
+      "fips": "27",
+      "usps": "MN",
+      "name": "Minnesota"
+    },
+    {
+      "fips": "28",
+      "usps": "MS",
+      "name": "Mississippi"
+    },
+    {
+      "fips": "29",
+      "usps": "MO",
+      "name": "Missouri"
+    },
+    {
+      "fips": "30",
+      "usps": "MT",
+      "name": "Montana"
+    },
+    {
+      "fips": "31",
+      "usps": "NE",
+      "name": "Nebraska"
+    },
+    {
+      "fips": "32",
+      "usps": "NV",
+      "name": "Nevada"
+    },
+    {
+      "fips": "33",
+      "usps": "NH",
+      "name": "New Hampshire"
+    },
+    {
+      "fips": "34",
+      "usps": "NJ",
+      "name": "New Jersey"
+    },
+    {
+      "fips": "35",
+      "usps": "NM",
+      "name": "New Mexico"
+    },
+    {
+      "fips": "36",
+      "usps": "NY",
+      "name": "New York"
+    },
+    {
+      "fips": "37",
+      "usps": "NC",
+      "name": "North Carolina"
+    },
+    {
+      "fips": "38",
+      "usps": "ND",
+      "name": "North Dakota"
+    },
+    {
+      "fips": "39",
+      "usps": "OH",
+      "name": "Ohio"
+    },
+    {
+      "fips": "40",
+      "usps": "OK",
+      "name": "Oklahoma"
+    },
+    {
+      "fips": "41",
+      "usps": "OR",
+      "name": "Oregon"
+    },
+    {
+      "fips": "42",
+      "usps": "PA",
+      "name": "Pennsylvania"
+    },
+    {
+      "fips": "44",
+      "usps": "RI",
+      "name": "Rhode Island"
+    },
+    {
+      "fips": "45",
+      "usps": "SC",
+      "name": "South Carolina"
+    },
+    {
+      "fips": "46",
+      "usps": "SD",
+      "name": "South Dakota"
+    },
+    {
+      "fips": "47",
+      "usps": "TN",
+      "name": "Tennessee"
+    },
+    {
+      "fips": "48",
+      "usps": "TX",
+      "name": "Texas"
+    },
+    {
+      "fips": "49",
+      "usps": "UT",
+      "name": "Utah"
+    },
+    {
+      "fips": "50",
+      "usps": "VT",
+      "name": "Vermont"
+    },
+    {
+      "fips": "51",
+      "usps": "VA",
+      "name": "Virginia"
+    },
+    {
+      "fips": "53",
+      "usps": "WA",
+      "name": "Washington"
+    },
+    {
+      "fips": "54",
+      "usps": "WV",
+      "name": "West Virginia"
+    },
+    {
+      "fips": "55",
+      "usps": "WI",
+      "name": "Wisconsin"
+    },
+    {
+      "fips": "56",
+      "usps": "WY",
+      "name": "Wyoming"
+    }
+  ],
+  "national": {
+    "fips": "US",
+    "name": "United States"
+  },
+  "catalog": {
+    "child-count-environments": {
+      "years": [
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ],
+      "entries": [
+        {
+          "year": 2012,
+          "url": "https://data.ed.gov/dataset/71ca7d0c-a161-4abe-9e2b-4e68ffb1061a/resource/be8653e8-3c4f-476e-bf57-db028c9cad97/download/bchildcountandedenvironments2012.csv",
+          "resourceName": "2012"
+        },
+        {
+          "year": 2013,
+          "url": "https://data.ed.gov/dataset/71ca7d0c-a161-4abe-9e2b-4e68ffb1061a/resource/1ab4845e-77c3-4aa5-a3d5-1a06df66ae45/download/bchildcountandedenvironments2013.csv",
+          "resourceName": "2013"
+        },
+        {
+          "year": 2014,
+          "url": "https://data.ed.gov/dataset/71ca7d0c-a161-4abe-9e2b-4e68ffb1061a/resource/9e399910-ae82-4153-a944-40ac45bcfa99/download/bchildcountandedenvironments2014.csv",
+          "resourceName": "2014"
+        },
+        {
+          "year": 2015,
+          "url": "https://data.ed.gov/dataset/71ca7d0c-a161-4abe-9e2b-4e68ffb1061a/resource/b539c6c9-b185-4f8d-ad59-f5410e67ff18/download/bchildcountandedenvironments2015.csv",
+          "resourceName": "2015"
+        },
+        {
+          "year": 2016,
+          "url": "https://data.ed.gov/dataset/71ca7d0c-a161-4abe-9e2b-4e68ffb1061a/resource/2cb35a62-38bd-4d81-bdc2-2d59ef8bb1a5/download/bchildcountandedenvironments2016.csv",
+          "resourceName": "2016"
+        },
+        {
+          "year": 2018,
+          "url": "https://data.ed.gov/dataset/71ca7d0c-a161-4abe-9e2b-4e68ffb1061a/resource/28717e8d-6917-4b6c-85b2-ab49891cf2eb/download/bchildcountandedenvironments2017-18.csv",
+          "resourceName": "2017"
+        },
+        {
+          "year": 2019,
+          "url": "https://data.ed.gov/dataset/71ca7d0c-a161-4abe-9e2b-4e68ffb1061a/resource/f0a864b2-326a-4f5c-9156-dfa3b6056812/download/bchildcountandedenvironments2018-19.csv",
+          "resourceName": "2018"
+        },
+        {
+          "year": 2020,
+          "url": "https://data.ed.gov/dataset/71ca7d0c-a161-4abe-9e2b-4e68ffb1061a/resource/c49009eb-a269-4131-9bbe-7d8a3f67f649/download/bchildcountandedenvironments2019-20.csv",
+          "resourceName": "2019"
+        },
+        {
+          "year": 2021,
+          "url": "https://data.ed.gov/dataset/71ca7d0c-a161-4abe-9e2b-4e68ffb1061a/resource/c515f168-be9c-4505-a6d7-d52a47b9b2b7/download/bchildcountandedenvironment2020-21.csv",
+          "resourceName": "2020"
+        },
+        {
+          "year": 2022,
+          "url": "https://data.ed.gov/dataset/71ca7d0c-a161-4abe-9e2b-4e68ffb1061a/resource/22294e78-ff8b-48cf-8f5e-5a84f183ec22/download/bchildcountandedenvironment2021-22.csv",
+          "resourceName": "2021"
+        },
+        {
+          "year": 2023,
+          "url": "https://data.ed.gov/dataset/71ca7d0c-a161-4abe-9e2b-4e68ffb1061a/resource/91dfcdc0-7e9b-4945-8319-684f9ffd2a24/download/bchildcountandedenvironment2022-23.csv",
+          "resourceName": "2022"
+        },
+        {
+          "year": 2024,
+          "url": "https://data.ed.gov/dataset/71ca7d0c-a161-4abe-9e2b-4e68ffb1061a/resource/aa572553-f494-49a6-a01e-99c52f0cf948/download/bchildcountandedenvironment2023-24.csv",
+          "resourceName": "2023"
+        },
+        {
+          "year": 2025,
+          "url": "https://data.ed.gov/dataset/71ca7d0c-a161-4abe-9e2b-4e68ffb1061a/resource/fdc6eb2c-4a4e-44ef-8b3d-01e68671e47c/download/bchildcountandedenvironment2024-25.csv",
+          "resourceName": "2024"
+        }
+      ]
+    },
+    "exiting": {
+      "years": [
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024
+      ],
+      "entries": [
+        {
+          "year": 2006,
+          "url": "https://data.ed.gov/dataset/0ca544c4-acc3-4afe-a439-827ffe343747/resource/719ee39c-6125-4392-8f34-6a877c1977f8/download/bexiting2005-06.csv",
+          "resourceName": "2005-2006"
+        },
+        {
+          "year": 2007,
+          "url": "https://data.ed.gov/dataset/0ca544c4-acc3-4afe-a439-827ffe343747/resource/f9af691b-02ee-4607-9d83-e25d2375c257/download/bexiting2006-07.csv",
+          "resourceName": "2006-2007"
+        },
+        {
+          "year": 2008,
+          "url": "https://data.ed.gov/dataset/0ca544c4-acc3-4afe-a439-827ffe343747/resource/9695ae04-1bb0-4f9b-bcd4-9bd47070ae38/download/bexiting2007-08.csv",
+          "resourceName": "2007-2008"
+        },
+        {
+          "year": 2009,
+          "url": "https://data.ed.gov/dataset/0ca544c4-acc3-4afe-a439-827ffe343747/resource/55bbd0cb-39c7-443e-846f-d4d06d9a4b8b/download/bexiting2008-09.csv",
+          "resourceName": "2008-2009"
+        },
+        {
+          "year": 2010,
+          "url": "https://data.ed.gov/dataset/0ca544c4-acc3-4afe-a439-827ffe343747/resource/219e6827-76c1-4bf2-bbf0-227219314315/download/bexiting2009-10.csv",
+          "resourceName": "2009-2010"
+        },
+        {
+          "year": 2011,
+          "url": "https://data.ed.gov/dataset/0ca544c4-acc3-4afe-a439-827ffe343747/resource/9ec503c3-2a51-47f1-8e88-a6d5b55f6e8f/download/bexiting2010-11.csv",
+          "resourceName": "2010-2011"
+        },
+        {
+          "year": 2012,
+          "url": "https://data.ed.gov/dataset/0ca544c4-acc3-4afe-a439-827ffe343747/resource/688a7995-dafc-45be-bef7-e4896072172d/download/bexiting2011-12.csv",
+          "resourceName": "2011-2012"
+        },
+        {
+          "year": 2013,
+          "url": "https://data.ed.gov/dataset/0ca544c4-acc3-4afe-a439-827ffe343747/resource/81d3326e-dea1-4111-86f7-d5e617f66143/download/bexiting2012-13.csv",
+          "resourceName": "2012-2013"
+        },
+        {
+          "year": 2014,
+          "url": "https://data.ed.gov/dataset/0ca544c4-acc3-4afe-a439-827ffe343747/resource/18b4aebd-d792-43d0-9383-a41e27e11514/download/bexiting2013-14.csv",
+          "resourceName": "2013-2014"
+        },
+        {
+          "year": 2015,
+          "url": "https://data.ed.gov/dataset/0ca544c4-acc3-4afe-a439-827ffe343747/resource/9e07ae8c-80f6-4201-ab72-b493184f52d0/download/bexiting2014-15.csv",
+          "resourceName": "2014-2015"
+        },
+        {
+          "year": 2016,
+          "url": "https://data.ed.gov/dataset/0ca544c4-acc3-4afe-a439-827ffe343747/resource/b708c838-4e59-4b0a-a35e-684f50c5bbe5/download/bexiting2015-16.csv",
+          "resourceName": "2015-2016"
+        },
+        {
+          "year": 2017,
+          "url": "https://data.ed.gov/dataset/0ca544c4-acc3-4afe-a439-827ffe343747/resource/c7fe41d2-d455-4f0a-9c5b-da27571b81ef/download/bexiting2016-17.csv",
+          "resourceName": "2016-2017"
+        },
+        {
+          "year": 2018,
+          "url": "https://data.ed.gov/dataset/0ca544c4-acc3-4afe-a439-827ffe343747/resource/d67ece99-dc2e-4184-8128-22c7830e0198/download/bexiting2017-18.csv",
+          "resourceName": "2017-2018"
+        },
+        {
+          "year": 2019,
+          "url": "https://data.ed.gov/dataset/0ca544c4-acc3-4afe-a439-827ffe343747/resource/bfa0fe39-f5b1-42ff-9424-e823566158b3/download/bexiting2018-19-4.csv",
+          "resourceName": "2018-2019"
+        },
+        {
+          "year": 2020,
+          "url": "https://data.ed.gov/dataset/0ca544c4-acc3-4afe-a439-827ffe343747/resource/c85f9ff8-170e-4bc6-80b5-c880013f89d2/download/bexiting2019-20-10.csv",
+          "resourceName": "2019-2020"
+        },
+        {
+          "year": 2021,
+          "url": "https://data.ed.gov/dataset/0ca544c4-acc3-4afe-a439-827ffe343747/resource/bff63bd7-574e-45cc-b733-4cf81f1764db/download/bexiting2020-21-13.csv",
+          "resourceName": "2020-2021"
+        },
+        {
+          "year": 2022,
+          "url": "https://data.ed.gov/dataset/0ca544c4-acc3-4afe-a439-827ffe343747/resource/37be9243-53f6-4308-94a9-f44374ed88c3/download/bexiting2021-22-2.csv",
+          "resourceName": "2021-2022"
+        },
+        {
+          "year": 2023,
+          "url": "https://data.ed.gov/dataset/0ca544c4-acc3-4afe-a439-827ffe343747/resource/6b0342de-14f4-44ea-9e0e-e10bcfad84f3/download/bexiting2022-23.csv",
+          "resourceName": "2022-2023"
+        },
+        {
+          "year": 2024,
+          "url": "https://data.ed.gov/dataset/0ca544c4-acc3-4afe-a439-827ffe343747/resource/3705d2cb-29ba-4d2b-9cd3-2268d2ca835b/download/bexiting2023-24-1.csv",
+          "resourceName": "2023-2024"
+        }
+      ]
+    },
+    "discipline": {
+      "years": [
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024
+      ],
+      "entries": [
+        {
+          "year": 2006,
+          "url": "https://data.ed.gov/dataset/f6d89a58-41ad-4b4b-9a39-1d6c1b2a1256/resource/2fd34396-bb76-4fab-93c0-00702e156f62/download/bdiscipline2005-06.csv",
+          "resourceName": "2005-2006"
+        },
+        {
+          "year": 2007,
+          "url": "https://data.ed.gov/dataset/f6d89a58-41ad-4b4b-9a39-1d6c1b2a1256/resource/623f4dcd-f58d-4141-bc7a-0396b7e45251/download/bdiscipline2006-07.csv",
+          "resourceName": "2006-2007"
+        },
+        {
+          "year": 2008,
+          "url": "https://data.ed.gov/dataset/f6d89a58-41ad-4b4b-9a39-1d6c1b2a1256/resource/964f9dbd-282f-4bd4-83db-2b85964586d6/download/bdiscipline2007-08.csv",
+          "resourceName": "2007-2008"
+        },
+        {
+          "year": 2009,
+          "url": "https://data.ed.gov/dataset/f6d89a58-41ad-4b4b-9a39-1d6c1b2a1256/resource/0f4846b7-3cdb-47f6-aa11-fb59a67f0757/download/bdiscipline2008-09.csv",
+          "resourceName": "2008-2009"
+        },
+        {
+          "year": 2010,
+          "url": "https://data.ed.gov/dataset/f6d89a58-41ad-4b4b-9a39-1d6c1b2a1256/resource/dba09d6e-36e8-420c-be53-85cdac8aa7f6/download/bdiscipline2009-10.csv",
+          "resourceName": "2009-2010"
+        },
+        {
+          "year": 2011,
+          "url": "https://data.ed.gov/dataset/f6d89a58-41ad-4b4b-9a39-1d6c1b2a1256/resource/6620d547-e994-49be-9ea7-5ece0f261171/download/bdiscipline2010-11.csv",
+          "resourceName": "2010-2011"
+        },
+        {
+          "year": 2012,
+          "url": "https://data.ed.gov/dataset/f6d89a58-41ad-4b4b-9a39-1d6c1b2a1256/resource/395ed4a0-fb2b-49ca-bf5d-8c5dbcd76a03/download/bdiscipline2011-12.csv",
+          "resourceName": "2011-2012"
+        },
+        {
+          "year": 2013,
+          "url": "https://data.ed.gov/dataset/f6d89a58-41ad-4b4b-9a39-1d6c1b2a1256/resource/385670a9-6721-4d2f-a363-50e6eab4e16c/download/bdiscipline2012-13.csv",
+          "resourceName": "2012-2013"
+        },
+        {
+          "year": 2014,
+          "url": "https://data.ed.gov/dataset/f6d89a58-41ad-4b4b-9a39-1d6c1b2a1256/resource/595fbafd-01a2-481f-9fb8-5d0076f427cb/download/bdiscipline2013-14.csv",
+          "resourceName": "2013-2014"
+        },
+        {
+          "year": 2015,
+          "url": "https://data.ed.gov/dataset/f6d89a58-41ad-4b4b-9a39-1d6c1b2a1256/resource/5ca5cd7e-735c-4464-a46a-2eb43e50a2a1/download/bdiscipline2014-15.csv",
+          "resourceName": "2014-2015"
+        },
+        {
+          "year": 2016,
+          "url": "https://data.ed.gov/dataset/f6d89a58-41ad-4b4b-9a39-1d6c1b2a1256/resource/e7847fc2-4f74-48cd-b6f7-21ab78da6f6d/download/bdiscipline2015-16.csv",
+          "resourceName": "2015-2016"
+        },
+        {
+          "year": 2017,
+          "url": "https://data.ed.gov/dataset/f6d89a58-41ad-4b4b-9a39-1d6c1b2a1256/resource/79538f65-0afa-44ee-98b6-9252a222726d/download/bdiscipline2016-17.csv",
+          "resourceName": "2016-2017"
+        },
+        {
+          "year": 2018,
+          "url": "https://data.ed.gov/dataset/f6d89a58-41ad-4b4b-9a39-1d6c1b2a1256/resource/254a6deb-d92c-4f2a-8462-33d5826cee2f/download/bdiscipline2017-18.csv",
+          "resourceName": "2017-2018"
+        },
+        {
+          "year": 2019,
+          "url": "https://data.ed.gov/dataset/f6d89a58-41ad-4b4b-9a39-1d6c1b2a1256/resource/8dd7ae20-2e1a-4f48-ad12-ef19a2a8c301/download/bdiscipline2018-19.csv",
+          "resourceName": "2018-2019"
+        },
+        {
+          "year": 2020,
+          "url": "https://data.ed.gov/dataset/f6d89a58-41ad-4b4b-9a39-1d6c1b2a1256/resource/295e7384-945d-4fbe-97c5-f48d604846b3/download/bdiscipline2019-20.csv",
+          "resourceName": "2019-2020"
+        },
+        {
+          "year": 2021,
+          "url": "https://data.ed.gov/dataset/f6d89a58-41ad-4b4b-9a39-1d6c1b2a1256/resource/d997b816-5df5-4865-b240-0e19bdbcc3a6/download/bdiscipline2020-21.csv",
+          "resourceName": "2020-2021"
+        },
+        {
+          "year": 2022,
+          "url": "https://data.ed.gov/dataset/f6d89a58-41ad-4b4b-9a39-1d6c1b2a1256/resource/0e251906-925b-4423-b7b6-777450f435af/download/bdiscipline2021-22.csv",
+          "resourceName": "2021-2022"
+        },
+        {
+          "year": 2023,
+          "url": "https://data.ed.gov/dataset/f6d89a58-41ad-4b4b-9a39-1d6c1b2a1256/resource/d5c5cfb2-2c13-4f49-8e6d-1dfb356e4702/download/bdiscipline2022-23.csv",
+          "resourceName": "2022-23"
+        },
+        {
+          "year": 2024,
+          "url": "https://data.ed.gov/dataset/f6d89a58-41ad-4b4b-9a39-1d6c1b2a1256/resource/0cebaace-7144-46bc-9b77-401fe9d6e031/download/bdiscipline2023-24.csv",
+          "resourceName": "2023-24"
+        }
+      ]
+    },
+    "personnel": {
+      "years": [
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024
+      ],
+      "entries": [
+        {
+          "year": 2006,
+          "url": "https://data.ed.gov/dataset/fc85541b-d729-4722-8622-e814dae86b5b/resource/464e7c61-6ca6-41c5-8096-cdc6d022c1ad/download/bpersonnel2005.csv",
+          "resourceName": "2005-2006"
+        },
+        {
+          "year": 2007,
+          "url": "https://data.ed.gov/dataset/fc85541b-d729-4722-8622-e814dae86b5b/resource/806113c4-7545-4495-b6bc-aded4151785d/download/bpersonnel2006.csv",
+          "resourceName": "2006-2007"
+        },
+        {
+          "year": 2008,
+          "url": "https://data.ed.gov/dataset/fc85541b-d729-4722-8622-e814dae86b5b/resource/c2531e8d-9791-449e-8f4b-0f8b7122988f/download/bpersonnel2007.csv",
+          "resourceName": "2007-2008"
+        },
+        {
+          "year": 2009,
+          "url": "https://data.ed.gov/dataset/fc85541b-d729-4722-8622-e814dae86b5b/resource/0786a7b6-11ed-4c14-8123-6e5659e6852c/download/bpersonnel2008.csv",
+          "resourceName": "2008-2009"
+        },
+        {
+          "year": 2010,
+          "url": "https://data.ed.gov/dataset/fc85541b-d729-4722-8622-e814dae86b5b/resource/926a65b3-3448-4d0e-85f1-a1ccd14ff45f/download/bpersonnel2009.csv",
+          "resourceName": "2009-2010"
+        },
+        {
+          "year": 2011,
+          "url": "https://data.ed.gov/dataset/fc85541b-d729-4722-8622-e814dae86b5b/resource/2b0f16cb-1c8e-44fe-bd8a-92c6570190ee/download/bpersonnel2010.csv",
+          "resourceName": "2010-2011"
+        },
+        {
+          "year": 2012,
+          "url": "https://data.ed.gov/dataset/fc85541b-d729-4722-8622-e814dae86b5b/resource/fe375541-ee8e-4047-9d63-a67f21810a24/download/bpersonnel2011.csv",
+          "resourceName": "2011-2012"
+        },
+        {
+          "year": 2013,
+          "url": "https://data.ed.gov/dataset/fc85541b-d729-4722-8622-e814dae86b5b/resource/01a7f11a-9eff-41b3-b6de-9c01f8520ef5/download/bpersonnel2012.csv",
+          "resourceName": "2012-2013"
+        },
+        {
+          "year": 2014,
+          "url": "https://data.ed.gov/dataset/fc85541b-d729-4722-8622-e814dae86b5b/resource/13a6d44a-3823-4e9e-9035-7c7130a32c8b/download/bpersonnel2013.csv",
+          "resourceName": "2013-2014"
+        },
+        {
+          "year": 2015,
+          "url": "https://data.ed.gov/dataset/fc85541b-d729-4722-8622-e814dae86b5b/resource/5b57038f-04b8-4db0-b77b-a99e94ab2490/download/bpersonnel2014-15.csv",
+          "resourceName": "2014-2015"
+        },
+        {
+          "year": 2016,
+          "url": "https://data.ed.gov/dataset/fc85541b-d729-4722-8622-e814dae86b5b/resource/669da252-e841-4eeb-a3f4-5a704bd39af5/download/bpersonnel2015-16.csv",
+          "resourceName": "2015-2016"
+        },
+        {
+          "year": 2017,
+          "url": "https://data.ed.gov/dataset/fc85541b-d729-4722-8622-e814dae86b5b/resource/84851e8c-2b40-47b5-8b18-5ed23df71050/download/bpersonnel2016-17.csv",
+          "resourceName": "2016-2017"
+        },
+        {
+          "year": 2018,
+          "url": "https://data.ed.gov/dataset/fc85541b-d729-4722-8622-e814dae86b5b/resource/8d07cd93-13a4-4074-b2e1-13d2f9a56e07/download/bpersonnel2017-18.csv",
+          "resourceName": "2017-2018"
+        },
+        {
+          "year": 2019,
+          "url": "https://data.ed.gov/dataset/fc85541b-d729-4722-8622-e814dae86b5b/resource/e30cba12-9966-497e-aed1-2a74ca36f6e6/download/bpersonnel2018-19.csv",
+          "resourceName": "2018-2019"
+        },
+        {
+          "year": 2020,
+          "url": "https://data.ed.gov/dataset/fc85541b-d729-4722-8622-e814dae86b5b/resource/93444e87-110e-4727-86fc-11b58ce8cf7a/download/bpersonnel2019-20.csv",
+          "resourceName": "2019-2020"
+        },
+        {
+          "year": 2021,
+          "url": "https://data.ed.gov/dataset/fc85541b-d729-4722-8622-e814dae86b5b/resource/5063d8e8-12a3-4ec7-8346-5af0a9db3ceb/download/bpersonnel2020-21.csv",
+          "resourceName": "2020-2021"
+        },
+        {
+          "year": 2022,
+          "url": "https://data.ed.gov/dataset/fc85541b-d729-4722-8622-e814dae86b5b/resource/80bc1b6e-f748-4b2e-81a6-746d8fcbd975/download/bpersonnel2021-22.csv",
+          "resourceName": "2021-2022"
+        },
+        {
+          "year": 2023,
+          "url": "https://data.ed.gov/dataset/fc85541b-d729-4722-8622-e814dae86b5b/resource/430e0983-f158-429f-ad86-7e5b0677aaee/download/bpersonnel2022-23.csv",
+          "resourceName": "2022-2023"
+        },
+        {
+          "year": 2024,
+          "url": "https://data.ed.gov/dataset/fc85541b-d729-4722-8622-e814dae86b5b/resource/4f814d4e-a6b2-409c-ad14-a66f6718a669/download/bpersonnel2023-24.csv",
+          "resourceName": "2023-2024"
+        }
+      ]
+    },
+    "dispute-resolution": {
+      "years": [
+        2019,
+        2020,
+        2021,
+        2022,
+        2023
+      ],
+      "entries": [
+        {
+          "year": 2007,
+          "url": "https://data.ed.gov/dataset/19666ae7-6e53-4cb7-8b86-31795955de11/resource/7df1bf4e-1e94-4342-802e-8ce48acd7335/download/bdispres2006-07.csv",
+          "resourceName": "2006-2007"
+        },
+        {
+          "year": 2008,
+          "url": "https://data.ed.gov/dataset/19666ae7-6e53-4cb7-8b86-31795955de11/resource/c6180cfa-1eba-45c7-afa1-866520867bbc/download/bdispres2007-08.csv",
+          "resourceName": "2007-2008"
+        },
+        {
+          "year": 2009,
+          "url": "https://data.ed.gov/dataset/19666ae7-6e53-4cb7-8b86-31795955de11/resource/0bad2f67-188a-4e2e-898a-ca4cfb9a5140/download/bdispres2008-09.csv",
+          "resourceName": "2008-2009"
+        },
+        {
+          "year": 2010,
+          "url": "https://data.ed.gov/dataset/19666ae7-6e53-4cb7-8b86-31795955de11/resource/ec39b570-e45d-4b9e-a2a9-e5e647ae8ae4/download/bdispres2009-10.csv",
+          "resourceName": "2009-2010"
+        },
+        {
+          "year": 2011,
+          "url": "https://data.ed.gov/dataset/19666ae7-6e53-4cb7-8b86-31795955de11/resource/24ff4337-ac7a-475d-a3b7-94a016d2c461/download/bdispres2010-11.csv",
+          "resourceName": "2010-2011"
+        },
+        {
+          "year": 2012,
+          "url": "https://data.ed.gov/dataset/19666ae7-6e53-4cb7-8b86-31795955de11/resource/e8edc3e1-2479-4d25-b0b7-42ab110407cd/download/bdispres2011-12.csv",
+          "resourceName": "2011-2012"
+        },
+        {
+          "year": 2013,
+          "url": "https://data.ed.gov/dataset/19666ae7-6e53-4cb7-8b86-31795955de11/resource/5dcc8500-4108-4dc4-8ec6-dc15404e325e/download/bdispres2012-13.csv",
+          "resourceName": "2012-2013"
+        },
+        {
+          "year": 2014,
+          "url": "https://data.ed.gov/dataset/19666ae7-6e53-4cb7-8b86-31795955de11/resource/c657be89-e3a0-41ed-a5a4-c94ec30503de/download/bdispres2013-14.csv",
+          "resourceName": "2013-2014"
+        },
+        {
+          "year": 2015,
+          "url": "https://data.ed.gov/dataset/19666ae7-6e53-4cb7-8b86-31795955de11/resource/11b04d4d-18db-47fc-b316-5c2633df63f9/download/bdispres2014-15.csv",
+          "resourceName": "2014-2015"
+        },
+        {
+          "year": 2016,
+          "url": "https://data.ed.gov/dataset/19666ae7-6e53-4cb7-8b86-31795955de11/resource/ad839b62-eee9-477c-a453-a00789adb304/download/bdispres2015-16.csv",
+          "resourceName": "2015-2016"
+        },
+        {
+          "year": 2017,
+          "url": "https://data.ed.gov/dataset/19666ae7-6e53-4cb7-8b86-31795955de11/resource/174104a2-a3d1-4793-9456-dbdda6682147/download/bdispres2016-17.csv",
+          "resourceName": "2016-2017"
+        },
+        {
+          "year": 2018,
+          "url": "https://data.ed.gov/dataset/19666ae7-6e53-4cb7-8b86-31795955de11/resource/2e662be0-14c4-4b1b-939e-58cc925687b9/download/bdispres2017-18.csv",
+          "resourceName": "2017-2018"
+        },
+        {
+          "year": 2019,
+          "url": "https://data.ed.gov/dataset/19666ae7-6e53-4cb7-8b86-31795955de11/resource/04a9f334-bc47-4095-a28a-ae190ccded3d/download/bdispres2018-19.csv",
+          "resourceName": "2018-2019"
+        },
+        {
+          "year": 2020,
+          "url": "https://data.ed.gov/dataset/19666ae7-6e53-4cb7-8b86-31795955de11/resource/d8caff9a-1fd4-4c91-a522-9b22dd7bd860/download/bdispres2019-20.csv",
+          "resourceName": "2019-2020"
+        },
+        {
+          "year": 2021,
+          "url": "https://data.ed.gov/dataset/19666ae7-6e53-4cb7-8b86-31795955de11/resource/7a32cfe0-bd6c-4e6c-9829-9a8f868516bc/download/bdispres2020-21.csv",
+          "resourceName": "2020-2021"
+        },
+        {
+          "year": 2022,
+          "url": "https://data.ed.gov/dataset/19666ae7-6e53-4cb7-8b86-31795955de11/resource/57827762-f1d5-4d74-a356-2091b4c1aa67/download/bdispres2021-22.csv",
+          "resourceName": "2021-2022"
+        },
+        {
+          "year": 2023,
+          "url": "https://data.ed.gov/dataset/19666ae7-6e53-4cb7-8b86-31795955de11/resource/ff09e22d-fc88-404b-9527-8e5e6766d12f/download/bdispres2022-23.csv",
+          "resourceName": "2022-2023"
+        }
+      ]
+    }
+  }
+}
