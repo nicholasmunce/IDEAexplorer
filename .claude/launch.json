@@ -6,6 +6,12 @@
       "runtimeExecutable": "node",
       "runtimeArgs": ["web/serve.mjs"],
       "port": 8123
+    },
+    {
+      "name": "site",
+      "runtimeExecutable": "npm",
+      "runtimeArgs": ["--prefix", "site", "run", "dev"],
+      "port": 3000
     }
   ]
 }
