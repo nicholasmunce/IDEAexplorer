@@ -1,0 +1,619 @@
+{
+  "generatedAt": "2026-07-09T17:24:35.697Z",
+  "source": "OSEP SPP/APR and State Determination Letters (sites.ed.gov/idea/spp-apr-letters)",
+  "part": "B",
+  "entities": [
+    {
+      "code": "AK",
+      "name": "Alaska",
+      "fips": "02"
+    },
+    {
+      "code": "AL",
+      "name": "Alabama",
+      "fips": "01"
+    },
+    {
+      "code": "AR",
+      "name": "Arkansas",
+      "fips": "05"
+    },
+    {
+      "code": "AS",
+      "name": "American Samoa",
+      "fips": null
+    },
+    {
+      "code": "AZ",
+      "name": "Arizona",
+      "fips": "04"
+    },
+    {
+      "code": "BIE",
+      "name": "Bureau of Indian Education",
+      "fips": null
+    },
+    {
+      "code": "CA",
+      "name": "California",
+      "fips": "06"
+    },
+    {
+      "code": "CO",
+      "name": "Colorado",
+      "fips": "08"
+    },
+    {
+      "code": "CT",
+      "name": "Connecticut",
+      "fips": "09"
+    },
+    {
+      "code": "DC",
+      "name": "District of Columbia",
+      "fips": "11"
+    },
+    {
+      "code": "DE",
+      "name": "Delaware",
+      "fips": "10"
+    },
+    {
+      "code": "FL",
+      "name": "Florida",
+      "fips": "12"
+    },
+    {
+      "code": "FM",
+      "name": "Federated States of Micronesia",
+      "fips": null
+    },
+    {
+      "code": "GA",
+      "name": "Georgia",
+      "fips": "13"
+    },
+    {
+      "code": "GU",
+      "name": "Guam",
+      "fips": null
+    },
+    {
+      "code": "HI",
+      "name": "Hawaii",
+      "fips": "15"
+    },
+    {
+      "code": "IA",
+      "name": "Iowa",
+      "fips": "19"
+    },
+    {
+      "code": "ID",
+      "name": "Idaho",
+      "fips": "16"
+    },
+    {
+      "code": "IL",
+      "name": "Illinois",
+      "fips": "17"
+    },
+    {
+      "code": "IN",
+      "name": "Indiana",
+      "fips": "18"
+    },
+    {
+      "code": "KS",
+      "name": "Kansas",
+      "fips": "20"
+    },
+    {
+      "code": "KY",
+      "name": "Kentucky",
+      "fips": "21"
+    },
+    {
+      "code": "LA",
+      "name": "Louisiana",
+      "fips": "22"
+    },
+    {
+      "code": "MA",
+      "name": "Massachusetts",
+      "fips": "25"
+    },
+    {
+      "code": "MD",
+      "name": "Maryland",
+      "fips": "24"
+    },
+    {
+      "code": "ME",
+      "name": "Maine",
+      "fips": "23"
+    },
+    {
+      "code": "MH",
+      "name": "Marshall Islands",
+      "fips": null
+    },
+    {
+      "code": "MI",
+      "name": "Michigan",
+      "fips": "26"
+    },
+    {
+      "code": "MN",
+      "name": "Minnesota",
+      "fips": "27"
+    },
+    {
+      "code": "MO",
+      "name": "Missouri",
+      "fips": "29"
+    },
+    {
+      "code": "MP",
+      "name": "Northern Mariana Islands",
+      "fips": null
+    },
+    {
+      "code": "MS",
+      "name": "Mississippi",
+      "fips": "28"
+    },
+    {
+      "code": "MT",
+      "name": "Montana",
+      "fips": "30"
+    },
+    {
+      "code": "NC",
+      "name": "North Carolina",
+      "fips": "37"
+    },
+    {
+      "code": "ND",
+      "name": "North Dakota",
+      "fips": "38"
+    },
+    {
+      "code": "NE",
+      "name": "Nebraska",
+      "fips": "31"
+    },
+    {
+      "code": "NH",
+      "name": "New Hampshire",
+      "fips": "33"
+    },
+    {
+      "code": "NJ",
+      "name": "New Jersey",
+      "fips": "34"
+    },
+    {
+      "code": "NM",
+      "name": "New Mexico",
+      "fips": "35"
+    },
+    {
+      "code": "NV",
+      "name": "Nevada",
+      "fips": "32"
+    },
+    {
+      "code": "NY",
+      "name": "New York",
+      "fips": "36"
+    },
+    {
+      "code": "OH",
+      "name": "Ohio",
+      "fips": "39"
+    },
+    {
+      "code": "OK",
+      "name": "Oklahoma",
+      "fips": "40"
+    },
+    {
+      "code": "OR",
+      "name": "Oregon",
+      "fips": "41"
+    },
+    {
+      "code": "PA",
+      "name": "Pennsylvania",
+      "fips": "42"
+    },
+    {
+      "code": "PR",
+      "name": "Puerto Rico",
+      "fips": null
+    },
+    {
+      "code": "PW",
+      "name": "Palau",
+      "fips": null
+    },
+    {
+      "code": "RI",
+      "name": "Rhode Island",
+      "fips": "44"
+    },
+    {
+      "code": "SC",
+      "name": "South Carolina",
+      "fips": "45"
+    },
+    {
+      "code": "SD",
+      "name": "South Dakota",
+      "fips": "46"
+    },
+    {
+      "code": "TN",
+      "name": "Tennessee",
+      "fips": "47"
+    },
+    {
+      "code": "TX",
+      "name": "Texas",
+      "fips": "48"
+    },
+    {
+      "code": "UT",
+      "name": "Utah",
+      "fips": "49"
+    },
+    {
+      "code": "VA",
+      "name": "Virginia",
+      "fips": "51"
+    },
+    {
+      "code": "VI",
+      "name": "Virgin Islands",
+      "fips": null
+    },
+    {
+      "code": "VT",
+      "name": "Vermont",
+      "fips": "50"
+    },
+    {
+      "code": "WA",
+      "name": "Washington",
+      "fips": "53"
+    },
+    {
+      "code": "WI",
+      "name": "Wisconsin",
+      "fips": "55"
+    },
+    {
+      "code": "WV",
+      "name": "West Virginia",
+      "fips": "54"
+    },
+    {
+      "code": "WY",
+      "name": "Wyoming",
+      "fips": "56"
+    }
+  ],
+  "coverage": {
+    "2019": [
+      "AK",
+      "AL",
+      "AR",
+      "AS",
+      "AZ",
+      "BIE",
+      "CA",
+      "CO",
+      "CT",
+      "DC",
+      "DE",
+      "FL",
+      "FM",
+      "GA",
+      "GU",
+      "HI",
+      "IA",
+      "ID",
+      "IL",
+      "IN",
+      "KS",
+      "KY",
+      "LA",
+      "MA",
+      "MD",
+      "ME",
+      "MH",
+      "MI",
+      "MN",
+      "MO",
+      "MP",
+      "MS",
+      "MT",
+      "NC",
+      "ND",
+      "NE",
+      "NH",
+      "NJ",
+      "NM",
+      "NV",
+      "NY",
+      "OH",
+      "OK",
+      "OR",
+      "PA",
+      "PR",
+      "PW",
+      "RI",
+      "SC",
+      "SD",
+      "TN",
+      "TX",
+      "UT",
+      "VA",
+      "VI",
+      "VT",
+      "WA",
+      "WI",
+      "WV",
+      "WY"
+    ],
+    "2020": [
+      "AK",
+      "AL",
+      "AR",
+      "AS",
+      "AZ",
+      "BIE",
+      "CA",
+      "CO",
+      "CT",
+      "DC",
+      "DE",
+      "FL",
+      "FM",
+      "GA",
+      "GU",
+      "HI",
+      "IA",
+      "ID",
+      "IL",
+      "IN",
+      "KS",
+      "KY",
+      "LA",
+      "MA",
+      "MD",
+      "ME",
+      "MH",
+      "MI",
+      "MN",
+      "MO",
+      "MP",
+      "MS",
+      "MT",
+      "NC",
+      "ND",
+      "NE",
+      "NH",
+      "NJ",
+      "NM",
+      "NV",
+      "NY",
+      "OH",
+      "OK",
+      "OR",
+      "PA",
+      "PR",
+      "PW",
+      "RI",
+      "SC",
+      "SD",
+      "TN",
+      "TX",
+      "UT",
+      "VA",
+      "VI",
+      "VT",
+      "WA",
+      "WI",
+      "WV",
+      "WY"
+    ],
+    "2021": [
+      "AK",
+      "AL",
+      "AR",
+      "AS",
+      "AZ",
+      "BIE",
+      "CA",
+      "CO",
+      "CT",
+      "DC",
+      "DE",
+      "FL",
+      "FM",
+      "GA",
+      "GU",
+      "HI",
+      "IA",
+      "ID",
+      "IL",
+      "IN",
+      "KS",
+      "KY",
+      "LA",
+      "MA",
+      "MD",
+      "ME",
+      "MH",
+      "MI",
+      "MN",
+      "MO",
+      "MP",
+      "MS",
+      "MT",
+      "NC",
+      "ND",
+      "NE",
+      "NH",
+      "NJ",
+      "NM",
+      "NV",
+      "NY",
+      "OH",
+      "OK",
+      "OR",
+      "PA",
+      "PR",
+      "PW",
+      "RI",
+      "SC",
+      "SD",
+      "TN",
+      "TX",
+      "UT",
+      "VA",
+      "VI",
+      "VT",
+      "WA",
+      "WI",
+      "WV",
+      "WY"
+    ],
+    "2022": [
+      "AK",
+      "AL",
+      "AR",
+      "AS",
+      "AZ",
+      "BIE",
+      "CA",
+      "CO",
+      "CT",
+      "DC",
+      "DE",
+      "FL",
+      "FM",
+      "GA",
+      "GU",
+      "HI",
+      "IA",
+      "ID",
+      "IL",
+      "IN",
+      "KS",
+      "KY",
+      "LA",
+      "MA",
+      "MD",
+      "ME",
+      "MH",
+      "MI",
+      "MN",
+      "MO",
+      "MP",
+      "MS",
+      "MT",
+      "NC",
+      "ND",
+      "NE",
+      "NH",
+      "NJ",
+      "NM",
+      "NV",
+      "NY",
+      "OH",
+      "OK",
+      "OR",
+      "PA",
+      "PR",
+      "PW",
+      "RI",
+      "SC",
+      "SD",
+      "TN",
+      "TX",
+      "UT",
+      "VA",
+      "VI",
+      "VT",
+      "WA",
+      "WI",
+      "WV",
+      "WY"
+    ],
+    "2023": [
+      "AK",
+      "AL",
+      "AR",
+      "AS",
+      "AZ",
+      "BIE",
+      "CA",
+      "CO",
+      "CT",
+      "DC",
+      "DE",
+      "FL",
+      "FM",
+      "GA",
+      "GU",
+      "HI",
+      "IA",
+      "ID",
+      "IL",
+      "IN",
+      "KS",
+      "KY",
+      "LA",
+      "MA",
+      "MD",
+      "ME",
+      "MH",
+      "MI",
+      "MN",
+      "MO",
+      "MP",
+      "MS",
+      "MT",
+      "NC",
+      "ND",
+      "NE",
+      "NH",
+      "NJ",
+      "NM",
+      "NV",
+      "NY",
+      "OH",
+      "OK",
+      "OR",
+      "PA",
+      "PR",
+      "PW",
+      "RI",
+      "SC",
+      "SD",
+      "TN",
+      "TX",
+      "UT",
+      "VA",
+      "VI",
+      "VT",
+      "WA",
+      "WI",
+      "WV",
+      "WY"
+    ]
+  }
+}

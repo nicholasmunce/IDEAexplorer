@@ -25,6 +25,7 @@ The web visualization layer is not built yet.
 | IDEA Section 618 ingest (disability *categories*, LRE settings) | ✅ working |
 | Enrollment denominators + special-ed identification rate | ✅ working |
 | Web app (visualizations) | ✅ first cut |
+| SPP/APR ingest (18 indicators + determinations, every state) | ✅ working |
 
 ## Data sources
 
@@ -40,6 +41,12 @@ The web visualization layer is not built yet.
   task.
 - **NCES Common Core of Data (CCD)** — enrollment denominators (via the same
   Urban API), so counts can be shown as rates.
+- **[SPP/APR reports (OSEP)](https://sites.ed.gov/idea/spp-apr-letters)** —
+  every state's State Performance Plan / Annual Performance Report: targets
+  and actuals for the 18 Part B indicators, plus OSEP's annual determination
+  (Meets Requirements / Needs Assistance / Needs Intervention). States post
+  these as PDFs, but OSEP publishes the identical EMAPS-generated document as
+  .docx for all 60 entities — which is what we parse.
 
 ## Quick start
 
@@ -56,6 +63,11 @@ node ingest/run.ts --state 48 --year 2017      # Texas
 
 # Add --raw to also dump full school-level records under data/raw/
 node ingest/run.ts --state CA --year 2017 --raw
+
+# SPP/APR reports (18 indicators + OSEP determinations), every state:
+node ingest/runsppapr.ts --ffy 2023            # all 60 entities, one FFY
+node ingest/runsppapr.ts --from 2019 --to 2023 # full history
+node ingest/runsppapr.ts --ffy 2023 --states SC,CA
 ```
 
 Output is committed normalized JSON the web layer reads directly — no live API
@@ -81,8 +93,11 @@ dependency-free static HTML/JS; see DESIGN.md for the eventual framework path.
 ingest/            Source fetchers + normalization (TypeScript, no deps)
   schema.ts        Shared NormalizedRecord model, code mappings, state lookup
   lib/csv.ts       Dependency-free CSV parser (for IDEA 618 files)
-  sources/         One module per data source (urban.ts, idea618.ts, ccd.ts)
+  lib/zip.ts       Dependency-free ZIP reader (for .docx containers)
+  lib/docx.ts      .docx -> block stream (styled paragraphs + tables)
+  sources/         One module per data source (urban.ts, idea618.ts, sppapr.ts, ccd.ts)
   run.ts           CLI: ingest a state-year for all sources
+  runsppapr.ts     CLI: ingest SPP/APR reports for all states
 data/              Committed normalized output, partitioned by state/year
 web/               Static visualization app (build.ts inlines data, serve.mjs serves it)
 DESIGN.md          Data landscape, schema rationale, architecture, roadmap
