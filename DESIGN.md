@@ -177,6 +177,97 @@ anything the typed extraction misses is still recoverable without re-fetching.
 federal page yet (states post the newest year first; OSEP posts after
 determinations in June).
 
+## SPP/APR web layer (`ingest/derive/sppapr.ts` → `site/app/spp/`)
+
+The parsed reports are faithful to the documents, which makes them a poor thing
+to render: each report restates five prior years, sub-measures are labelled with
+whole sentences, and the same fact appears in several tables. A derive step
+turns the corpus into **two orthogonal slices of one cube**, so each of the four
+questions the UI answers is a single file read with no joins:
+
+```
+data/sppapr/derived/
+  index.json              entities, indicator catalog, every determination
+  states/<CODE>.json      one entity   × every indicator × every FFY   (views 1-2)
+  indicators/<ID>.json    one indicator × every entity   × every FFY   (views 3-4)
+```
+
+`node ingest/runsppaprderive.ts` rebuilds it from the committed corpus — no
+network, so it is cheap to re-run after a parser change.
+
+### Building the multi-year series
+
+The reports carry the same fact in two shapes: a `history` table restating the
+five prior years, and `measures` rows for the year the report covers. Merging
+them across the five ingested reports yields **FFY 2014-2023** — twice the depth
+of the reports themselves, because the FFY 2019 report's history reaches back to
+FFY 2014. Rules, in order of precedence:
+
+- Later reports win for `target`/`actual`: a restatement is the corrected value.
+- **A verdict the state published always beats one we compute.** Later reports
+  restate only target and actual, so without this rule a computed verdict would
+  silently overwrite the state's own "Did not meet target" — they disagree on
+  exact ties and where a target carries rules the tables don't show.
+- `N/A` is a real answer, not a missing one. In FFY 2020 the target equals the
+  new baseline and no verdict is owed, so we record "no verdict" rather than
+  manufacturing a "met" by comparing a number to itself (2,597 points).
+- Every value is a percentage, so anything outside ±100 is a misread cell (a
+  numerator that landed in the value column — 11 points, all indicator 3D). The
+  number is rejected and the source text kept.
+
+Sub-measures join across the two tables by a normalized key: `history` labels
+them "A"/"A1", `measures` with a full sentence ("A. Number of children with IEPs
+aged 5 …"), and indicator 3 needs both axes, so its key is subject + grade
+("Reading Grade 4").
+
+### Editorial metadata, checked against the documents
+
+Each indicator carries a hand-written `direction` (which way is good) and a
+`comparability` rating. Direction is **verified at build time**: `checkDirections`
+tallies the `>=`/`<=` comparators the states themselves printed, per sub-measure,
+and warns on any disagreement — which is how we caught that indicator 5's parts
+point opposite ways (5A up is good, 5B down is good) and that a few states split
+them further into A1/A2/A3. Cross-checking the computed verdict against the
+10,856 verdicts states printed agrees 99.7% of the time.
+
+`comparability` is the most important caption on the site. SPP/APR data looks
+like a national league table and mostly is not one:
+
+- `federal` — one federal definition, one federal source (indicators 5, 6, 12,
+  13, 15, 16, 18). States are directly comparable.
+- `mixed` — federally framed, state supplies a detail (1, 2, 3A, 11).
+- `state-defined` — the state picks the test, survey, or threshold (3B-3D, 4A,
+  4B, 7, 8, 9, 10, 14, 17). **Levels are not comparable across states**; only
+  each state against its own target is meaningful.
+
+### The cycle break
+
+FFY 2020 opened a new measurement cycle: every state set fresh baselines and
+targets, and OSEP reassigned indicator 3's sub-parts (FFY 2019's 3B was
+*participation*; from FFY 2020 3B is *proficiency*). Trend charts draw the break
+instead of smoothing over it, and indicator 3's series simply start at FFY 2020,
+because stitching them would compare participation to proficiency.
+
+### The four views
+
+| Question | Page | Form |
+| --- | --- | --- |
+| One state over time | `/spp/state/<CODE>` | reported value vs. the state's own target, per indicator, with met/missed marks |
+| One state in one year | `/spp/state/<CODE>` | scorecard of all 18 indicators for a chosen FFY, with year-over-year movement |
+| All states in one year | `/spp/indicator/<ID>` | ranked bars with the 51-jurisdiction median |
+| All states across years | `/spp/indicator/<ID>` | jurisdiction × FFY heatmap, by value or by whether the target was met |
+
+Pages are prerendered per jurisdiction and per indicator; the year, sub-measure,
+scope, sort, and highlight controls are client-side over the data already
+embedded in the page, so there is still no fetch at request time.
+
+Charts follow one encoding discipline: met-vs-missed is a green/red pair that
+red-green colourblind readers cannot separate, so it **always carries a shape or
+a word as well as a colour** (filled circle / diamond / hollow ring in charts, a
+labelled chip in tables). Value heatmaps use a single-hue sequential ramp where
+dark simply means "larger", with the direction stated in the legend rather than
+implied by colour.
+
 ## Roadmap — five chunks of work
 
 1. **Hosting & deployment** — Next.js *static export* to **GitHub Pages** via a
