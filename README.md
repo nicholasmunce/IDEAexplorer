@@ -14,8 +14,8 @@ single state — adding one is just another `--state` value.
 
 ## Status
 
-Early. The ingest pipeline is working end-to-end against live federal data.
-The web visualization layer is not built yet.
+Early, but end to end. The ingest pipeline runs against live federal data, and
+the Next.js site renders both sections from the committed JSON.
 
 | Piece | State |
 | --- | --- |
@@ -26,6 +26,7 @@ The web visualization layer is not built yet.
 | Enrollment denominators + special-ed identification rate | ✅ working |
 | Web app (visualizations) | ✅ first cut |
 | SPP/APR ingest (18 indicators + determinations, every state) | ✅ working |
+| SPP/APR web layer (state trends, one-year scorecards, cross-state views) | ✅ working |
 
 ## Data sources
 
@@ -68,6 +69,9 @@ node ingest/run.ts --state CA --year 2017 --raw
 node ingest/runsppapr.ts --ffy 2023            # all 60 entities, one FFY
 node ingest/runsppapr.ts --from 2019 --to 2023 # full history
 node ingest/runsppapr.ts --ffy 2023 --states SC,CA
+
+# Rebuild the web-ready SPP/APR view from the committed corpus (no network):
+node ingest/runsppaprderive.ts
 ```
 
 Output is committed normalized JSON the web layer reads directly — no live API
@@ -75,17 +79,38 @@ calls at request time.
 
 ### View the web app
 
+The site is a Next.js static export that reads the committed JSON at build time.
+
 ```bash
-# Inline a state-year into the page, then serve it
-node web/build.ts --state CA --year 2017
-node web/serve.mjs            # http://localhost:8123
+cd site
+npm install
+npm run dev                   # http://localhost:3000
+npm run export                # static site in site/out/
 ```
 
-The current cut visualizes: the special-education identification rate, the
-disability-category breakdown, the Least Restrictive Environment (educational
-setting) distribution, and an equity gap (chronic absenteeism, IDEA vs. all
-students) — each captioned with its source, year, and suppression note. It is
-dependency-free static HTML/JS; see DESIGN.md for the eventual framework path.
+Two sections:
+
+- **Section 618 data** (`/`, `/state/<FIPS>`) — identification rate, disability
+  categories, Least Restrictive Environment, graduation and dropout, discipline,
+  staffing, and disputes, per state and nationally.
+- **State performance / SPP/APR** (`/spp`) — every state's own targets and
+  results on the 18 IDEA Part B indicators, plus OSEP's annual determination,
+  in four views:
+
+  | Question | Where | Form |
+  | --- | --- | --- |
+  | One state over time | `/spp/state/<CODE>` | reported value vs. that state's target, FFY 2014–2023 |
+  | One state in one year | `/spp/state/<CODE>` | scorecard of all 18 indicators for a chosen year |
+  | All states in one year | `/spp/indicator/<ID>` | ranked bars with the 51-jurisdiction median |
+  | All states across years | `/spp/indicator/<ID>` | jurisdiction × year heatmap, by value or target met |
+
+Every indicator is labelled with whether cross-state comparison is meaningful —
+for over half of them each state picks its own test, survey, or threshold, so
+the levels are **not** comparable and only each state's trend against its own
+target is. See DESIGN.md for how that call was made and checked.
+
+The older dependency-free prototype still lives in `web/` (`node web/build.ts
+--state CA --year 2017 && node web/serve.mjs`).
 
 ## Layout
 
@@ -96,10 +121,13 @@ ingest/            Source fetchers + normalization (TypeScript, no deps)
   lib/zip.ts       Dependency-free ZIP reader (for .docx containers)
   lib/docx.ts      .docx -> block stream (styled paragraphs + tables)
   sources/         One module per data source (urban.ts, idea618.ts, sppapr.ts, ccd.ts)
+  derive/          Facts -> web-ready views (profile.ts for 618, sppapr.ts for SPP/APR)
   run.ts           CLI: ingest a state-year for all sources
   runsppapr.ts     CLI: ingest SPP/APR reports for all states
+  runsppaprderive.ts  CLI: rebuild the SPP/APR web view from the committed corpus
 data/              Committed normalized output, partitioned by state/year
-web/               Static visualization app (build.ts inlines data, serve.mjs serves it)
+site/              Next.js static-export site (reads data/ at build time)
+web/               Earlier dependency-free prototype (build.ts inlines data, serve.mjs serves it)
 DESIGN.md          Data landscape, schema rationale, architecture, roadmap
 ```
 

@@ -1,0 +1,2357 @@
+{
+  "generatedAt": "2026-07-27T23:20:49.930Z",
+  "source": "OSEP SPP/APR and State Determination Letters (sites.ed.gov/idea/spp-apr-letters)",
+  "part": "B",
+  "reportFfys": [
+    2019,
+    2020,
+    2021,
+    2022,
+    2023
+  ],
+  "seriesFfys": [
+    2014,
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023
+  ],
+  "entities": [
+    {
+      "code": "AK",
+      "name": "Alaska",
+      "fips": "02",
+      "isState": true
+    },
+    {
+      "code": "AL",
+      "name": "Alabama",
+      "fips": "01",
+      "isState": true
+    },
+    {
+      "code": "AR",
+      "name": "Arkansas",
+      "fips": "05",
+      "isState": true
+    },
+    {
+      "code": "AS",
+      "name": "American Samoa",
+      "fips": null,
+      "isState": false
+    },
+    {
+      "code": "AZ",
+      "name": "Arizona",
+      "fips": "04",
+      "isState": true
+    },
+    {
+      "code": "BIE",
+      "name": "Bureau of Indian Education",
+      "fips": null,
+      "isState": false
+    },
+    {
+      "code": "CA",
+      "name": "California",
+      "fips": "06",
+      "isState": true
+    },
+    {
+      "code": "CO",
+      "name": "Colorado",
+      "fips": "08",
+      "isState": true
+    },
+    {
+      "code": "CT",
+      "name": "Connecticut",
+      "fips": "09",
+      "isState": true
+    },
+    {
+      "code": "DC",
+      "name": "District of Columbia",
+      "fips": "11",
+      "isState": true
+    },
+    {
+      "code": "DE",
+      "name": "Delaware",
+      "fips": "10",
+      "isState": true
+    },
+    {
+      "code": "FL",
+      "name": "Florida",
+      "fips": "12",
+      "isState": true
+    },
+    {
+      "code": "FM",
+      "name": "Federated States of Micronesia",
+      "fips": null,
+      "isState": false
+    },
+    {
+      "code": "GA",
+      "name": "Georgia",
+      "fips": "13",
+      "isState": true
+    },
+    {
+      "code": "GU",
+      "name": "Guam",
+      "fips": null,
+      "isState": false
+    },
+    {
+      "code": "HI",
+      "name": "Hawaii",
+      "fips": "15",
+      "isState": true
+    },
+    {
+      "code": "IA",
+      "name": "Iowa",
+      "fips": "19",
+      "isState": true
+    },
+    {
+      "code": "ID",
+      "name": "Idaho",
+      "fips": "16",
+      "isState": true
+    },
+    {
+      "code": "IL",
+      "name": "Illinois",
+      "fips": "17",
+      "isState": true
+    },
+    {
+      "code": "IN",
+      "name": "Indiana",
+      "fips": "18",
+      "isState": true
+    },
+    {
+      "code": "KS",
+      "name": "Kansas",
+      "fips": "20",
+      "isState": true
+    },
+    {
+      "code": "KY",
+      "name": "Kentucky",
+      "fips": "21",
+      "isState": true
+    },
+    {
+      "code": "LA",
+      "name": "Louisiana",
+      "fips": "22",
+      "isState": true
+    },
+    {
+      "code": "MA",
+      "name": "Massachusetts",
+      "fips": "25",
+      "isState": true
+    },
+    {
+      "code": "MD",
+      "name": "Maryland",
+      "fips": "24",
+      "isState": true
+    },
+    {
+      "code": "ME",
+      "name": "Maine",
+      "fips": "23",
+      "isState": true
+    },
+    {
+      "code": "MH",
+      "name": "Marshall Islands",
+      "fips": null,
+      "isState": false
+    },
+    {
+      "code": "MI",
+      "name": "Michigan",
+      "fips": "26",
+      "isState": true
+    },
+    {
+      "code": "MN",
+      "name": "Minnesota",
+      "fips": "27",
+      "isState": true
+    },
+    {
+      "code": "MO",
+      "name": "Missouri",
+      "fips": "29",
+      "isState": true
+    },
+    {
+      "code": "MP",
+      "name": "Northern Mariana Islands",
+      "fips": null,
+      "isState": false
+    },
+    {
+      "code": "MS",
+      "name": "Mississippi",
+      "fips": "28",
+      "isState": true
+    },
+    {
+      "code": "MT",
+      "name": "Montana",
+      "fips": "30",
+      "isState": true
+    },
+    {
+      "code": "NC",
+      "name": "North Carolina",
+      "fips": "37",
+      "isState": true
+    },
+    {
+      "code": "ND",
+      "name": "North Dakota",
+      "fips": "38",
+      "isState": true
+    },
+    {
+      "code": "NE",
+      "name": "Nebraska",
+      "fips": "31",
+      "isState": true
+    },
+    {
+      "code": "NH",
+      "name": "New Hampshire",
+      "fips": "33",
+      "isState": true
+    },
+    {
+      "code": "NJ",
+      "name": "New Jersey",
+      "fips": "34",
+      "isState": true
+    },
+    {
+      "code": "NM",
+      "name": "New Mexico",
+      "fips": "35",
+      "isState": true
+    },
+    {
+      "code": "NV",
+      "name": "Nevada",
+      "fips": "32",
+      "isState": true
+    },
+    {
+      "code": "NY",
+      "name": "New York",
+      "fips": "36",
+      "isState": true
+    },
+    {
+      "code": "OH",
+      "name": "Ohio",
+      "fips": "39",
+      "isState": true
+    },
+    {
+      "code": "OK",
+      "name": "Oklahoma",
+      "fips": "40",
+      "isState": true
+    },
+    {
+      "code": "OR",
+      "name": "Oregon",
+      "fips": "41",
+      "isState": true
+    },
+    {
+      "code": "PA",
+      "name": "Pennsylvania",
+      "fips": "42",
+      "isState": true
+    },
+    {
+      "code": "PR",
+      "name": "Puerto Rico",
+      "fips": null,
+      "isState": false
+    },
+    {
+      "code": "PW",
+      "name": "Palau",
+      "fips": null,
+      "isState": false
+    },
+    {
+      "code": "RI",
+      "name": "Rhode Island",
+      "fips": "44",
+      "isState": true
+    },
+    {
+      "code": "SC",
+      "name": "South Carolina",
+      "fips": "45",
+      "isState": true
+    },
+    {
+      "code": "SD",
+      "name": "South Dakota",
+      "fips": "46",
+      "isState": true
+    },
+    {
+      "code": "TN",
+      "name": "Tennessee",
+      "fips": "47",
+      "isState": true
+    },
+    {
+      "code": "TX",
+      "name": "Texas",
+      "fips": "48",
+      "isState": true
+    },
+    {
+      "code": "UT",
+      "name": "Utah",
+      "fips": "49",
+      "isState": true
+    },
+    {
+      "code": "VA",
+      "name": "Virginia",
+      "fips": "51",
+      "isState": true
+    },
+    {
+      "code": "VI",
+      "name": "Virgin Islands",
+      "fips": null,
+      "isState": false
+    },
+    {
+      "code": "VT",
+      "name": "Vermont",
+      "fips": "50",
+      "isState": true
+    },
+    {
+      "code": "WA",
+      "name": "Washington",
+      "fips": "53",
+      "isState": true
+    },
+    {
+      "code": "WI",
+      "name": "Wisconsin",
+      "fips": "55",
+      "isState": true
+    },
+    {
+      "code": "WV",
+      "name": "West Virginia",
+      "fips": "54",
+      "isState": true
+    },
+    {
+      "code": "WY",
+      "name": "Wyoming",
+      "fips": "56",
+      "isState": true
+    }
+  ],
+  "indicators": [
+    {
+      "id": "1",
+      "title": "Graduation",
+      "short": "Graduation",
+      "kind": "results",
+      "direction": "higher",
+      "comparability": "mixed",
+      "note": "Each state reports its own ESEA four-year adjusted-cohort graduation rate for students with IEPs, so cohort and diploma rules differ somewhat between states.",
+      "groups": [
+        {
+          "key": "_",
+          "label": "Overall",
+          "longLabel": null,
+          "direction": "higher"
+        }
+      ],
+      "primaryGroup": "_",
+      "ffys": [
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023
+      ]
+    },
+    {
+      "id": "2",
+      "title": "Drop Out",
+      "short": "Dropout",
+      "kind": "results",
+      "direction": "lower",
+      "comparability": "mixed",
+      "note": "Uses each state's own ESEA dropout definition; what counts as a dropout differs somewhat between states.",
+      "groups": [
+        {
+          "key": "_",
+          "label": "Overall",
+          "longLabel": null,
+          "direction": "lower"
+        }
+      ],
+      "primaryGroup": "_",
+      "ffys": [
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023
+      ]
+    },
+    {
+      "id": "3A",
+      "title": "Participation for Children with IEPs",
+      "short": "Assessment participation",
+      "kind": "results",
+      "direction": "higher",
+      "comparability": "mixed",
+      "note": "Participation is measured against each state's own assessment system, but the measure (share of children with IEPs tested) is close to comparable.",
+      "groups": [
+        {
+          "key": "Math Grade 4",
+          "label": "Math Grade 4",
+          "longLabel": "A — Grade 4",
+          "direction": "higher"
+        },
+        {
+          "key": "Math Grade 8",
+          "label": "Math Grade 8",
+          "longLabel": "B — Grade 8",
+          "direction": "higher"
+        },
+        {
+          "key": "Math High school",
+          "label": "Math High school",
+          "longLabel": "C — Grade HS",
+          "direction": "higher"
+        },
+        {
+          "key": "Reading Grade 4",
+          "label": "Reading Grade 4",
+          "longLabel": "A — Grade 4",
+          "direction": "higher"
+        },
+        {
+          "key": "Reading Grade 8",
+          "label": "Reading Grade 8",
+          "longLabel": "B — Grade 8",
+          "direction": "higher"
+        },
+        {
+          "key": "Reading High school",
+          "label": "Reading High school",
+          "longLabel": "C — Grade HS",
+          "direction": "higher"
+        }
+      ],
+      "primaryGroup": "Reading Grade 4",
+      "ffys": [
+        2020,
+        2021,
+        2022,
+        2023
+      ],
+      "seriesStartsAt": 2020
+    },
+    {
+      "id": "3B",
+      "title": "Proficiency for Children with IEPs (Grade Level Academic Achievement Standards)",
+      "short": "Proficiency (grade level)",
+      "kind": "results",
+      "direction": "higher",
+      "comparability": "state-defined",
+      "note": "Every state uses its own tests and its own cut scores, so proficiency levels cannot be compared between states. Compare each state to its own target instead.",
+      "groups": [
+        {
+          "key": "Math Grade 4",
+          "label": "Math Grade 4",
+          "longLabel": "A — Elementary School",
+          "direction": "higher"
+        },
+        {
+          "key": "Math Grade 8",
+          "label": "Math Grade 8",
+          "longLabel": "B — Middle School",
+          "direction": "higher"
+        },
+        {
+          "key": "Math High school",
+          "label": "Math High school",
+          "longLabel": "C — High School",
+          "direction": "higher"
+        },
+        {
+          "key": "Reading Grade 4",
+          "label": "Reading Grade 4",
+          "longLabel": "A — Elementary School",
+          "direction": "higher"
+        },
+        {
+          "key": "Reading Grade 8",
+          "label": "Reading Grade 8",
+          "longLabel": "B — Middle School",
+          "direction": "higher"
+        },
+        {
+          "key": "Reading High school",
+          "label": "Reading High school",
+          "longLabel": "C — High School",
+          "direction": "higher"
+        }
+      ],
+      "primaryGroup": "Reading Grade 4",
+      "ffys": [
+        2020,
+        2021,
+        2022,
+        2023
+      ],
+      "seriesStartsAt": 2020
+    },
+    {
+      "id": "3C",
+      "title": "Proficiency for Children with IEPs (Alternate Academic Achievement Standards)",
+      "short": "Proficiency (alternate)",
+      "kind": "results",
+      "direction": "higher",
+      "comparability": "state-defined",
+      "note": "Alternate assessments and achievement standards are set by each state; levels are not comparable between states.",
+      "groups": [
+        {
+          "key": "Math Grade 4",
+          "label": "Math Grade 4",
+          "longLabel": "A — Elementary/Middle",
+          "direction": "higher"
+        },
+        {
+          "key": "Math Grade 8",
+          "label": "Math Grade 8",
+          "longLabel": "B — Middle School",
+          "direction": "higher"
+        },
+        {
+          "key": "Math High school",
+          "label": "Math High school",
+          "longLabel": "C — High School",
+          "direction": "higher"
+        },
+        {
+          "key": "Reading Grade 4",
+          "label": "Reading Grade 4",
+          "longLabel": "A — Elementary/Middle",
+          "direction": "higher"
+        },
+        {
+          "key": "Reading Grade 8",
+          "label": "Reading Grade 8",
+          "longLabel": "B — Middle School",
+          "direction": "higher"
+        },
+        {
+          "key": "Reading High school",
+          "label": "Reading High school",
+          "longLabel": "C — High School",
+          "direction": "higher"
+        }
+      ],
+      "primaryGroup": "Reading Grade 4",
+      "ffys": [
+        2020,
+        2021,
+        2022,
+        2023
+      ],
+      "seriesStartsAt": 2020
+    },
+    {
+      "id": "3D",
+      "title": "Gap in Proficiency Rates (Grade Level Academic Achievement Standards)",
+      "short": "Proficiency gap",
+      "kind": "results",
+      "direction": "lower",
+      "comparability": "state-defined",
+      "note": "A gap between two state-specific rates. The gap is more comparable than the rates themselves, but still rests on each state's own test.",
+      "groups": [
+        {
+          "key": "Math Grade 4",
+          "label": "Math Grade 4",
+          "longLabel": "A — Grade 4 — 13.13% — 36.59%",
+          "direction": "lower"
+        },
+        {
+          "key": "Math Grade 8",
+          "label": "Math Grade 8",
+          "longLabel": "B — Grade 8 — 22.01% — 53.82%",
+          "direction": "lower"
+        },
+        {
+          "key": "Math High school",
+          "label": "Math High school",
+          "longLabel": "C — Grade HS — 14.03% — 34.03%",
+          "direction": "lower"
+        },
+        {
+          "key": "Reading Grade 4",
+          "label": "Reading Grade 4",
+          "longLabel": "A — Grade 4 — 12.30% — 37.12%",
+          "direction": "lower"
+        },
+        {
+          "key": "Reading Grade 8",
+          "label": "Reading Grade 8",
+          "longLabel": "B — Grade 8 — 11.83% — 51.67%",
+          "direction": "lower"
+        },
+        {
+          "key": "Reading High school",
+          "label": "Reading High school",
+          "longLabel": "C — Grade HS — 10.03% — 36.22%",
+          "direction": "lower"
+        }
+      ],
+      "primaryGroup": "Reading Grade 4",
+      "ffys": [
+        2020,
+        2021,
+        2022,
+        2023
+      ],
+      "seriesStartsAt": 2020
+    },
+    {
+      "id": "4A",
+      "title": "Suspension/Expulsion",
+      "short": "Suspension/expulsion",
+      "kind": "results",
+      "direction": "lower",
+      "comparability": "state-defined",
+      "note": "The share of districts with a 'significant discrepancy' in long suspensions — but each state sets its own discrepancy threshold and minimum district size, so a low number can mean a lenient threshold rather than less exclusion.",
+      "groups": [
+        {
+          "key": "_",
+          "label": "Overall",
+          "longLabel": null,
+          "direction": "lower"
+        }
+      ],
+      "primaryGroup": "_",
+      "ffys": [
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023
+      ]
+    },
+    {
+      "id": "4B",
+      "title": "Suspension/Expulsion",
+      "short": "Suspension/expulsion by race",
+      "kind": "compliance",
+      "direction": "lower",
+      "comparability": "state-defined",
+      "note": "Same state-set threshold caveat as 4A, applied to racial/ethnic disparities plus a policy-compliance review.",
+      "groups": [
+        {
+          "key": "_",
+          "label": "Overall",
+          "longLabel": null,
+          "direction": "lower"
+        }
+      ],
+      "primaryGroup": "_",
+      "ffys": [
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023
+      ]
+    },
+    {
+      "id": "5",
+      "title": "Education Environments (children 5 (Kindergarten) - 21)",
+      "short": "Educational settings (5–21)",
+      "kind": "results",
+      "direction": "higher",
+      "comparability": "federal",
+      "note": "Computed from the federal IDEA Section 618 child count and educational environments collection. The setting categories are federally defined, so states are directly comparable.",
+      "groups": [
+        {
+          "key": "A",
+          "label": "In regular class ≥80% of day",
+          "longLabel": "A. Number of children with IEPs aged 5 (kindergarten) through 21 inside the regular class 80% or more of the day",
+          "direction": "higher"
+        },
+        {
+          "key": "B",
+          "label": "In regular class <40% of day",
+          "longLabel": "B. Number of children with IEPs aged 5 (kindergarten) through 21 inside the regular class less than 40% of the day",
+          "direction": "lower"
+        },
+        {
+          "key": "C",
+          "label": "Separate school, residential, or homebound",
+          "longLabel": "C. Number of children with IEPs aged 5 (kindergarten) through 21 inside separate schools, residential facilities, or homebound/hospital placements [c1+c2+c3]",
+          "direction": "lower"
+        }
+      ],
+      "primaryGroup": "A",
+      "ffys": [
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023
+      ]
+    },
+    {
+      "id": "6",
+      "title": "Preschool Environments",
+      "short": "Preschool settings (3–5)",
+      "kind": "results",
+      "direction": "higher",
+      "comparability": "federal",
+      "note": "From the same federal IDEA Section 618 collection, for children ages 3–5. Federally defined categories, so states are directly comparable.",
+      "groups": [
+        {
+          "key": "_",
+          "label": "Overall",
+          "longLabel": null,
+          "direction": "higher"
+        },
+        {
+          "key": "A",
+          "label": "Regular early childhood program",
+          "longLabel": "A. A regular early childhood program and receiving the majority of special education and related services in the regular early childhood program",
+          "direction": "higher"
+        },
+        {
+          "key": "A1",
+          "label": "A1. A regular early childhood program and receiving the majority of…",
+          "longLabel": "A1. A regular early childhood program and receiving the majority of special education and related services in the regular early childhood program",
+          "direction": "higher"
+        },
+        {
+          "key": "A2",
+          "label": "A2. A regular early childhood program and receiving the majority of…",
+          "longLabel": "A2. A regular early childhood program and receiving the majority of special education and related services in the regular early childhood program",
+          "direction": "higher"
+        },
+        {
+          "key": "A3",
+          "label": "A3. 3. A regular early childhood program and receiving the majority of…",
+          "longLabel": "A3. A regular early childhood program and receiving the majority of special education and related services in the regular early childhood program",
+          "direction": "higher"
+        },
+        {
+          "key": "B",
+          "label": "Separate special education class or school",
+          "longLabel": "B. Separate special education class, separate school, or residential facility",
+          "direction": "lower"
+        },
+        {
+          "key": "B1",
+          "label": "B1. Separate special education class, separate school, or residential…",
+          "longLabel": "B1. Separate special education class, separate school, or residential facility",
+          "direction": "lower"
+        },
+        {
+          "key": "B2",
+          "label": "B2. Separate special education class, separate school, or residential…",
+          "longLabel": "B2. Separate special education class, separate school, or residential facility",
+          "direction": "lower"
+        },
+        {
+          "key": "B3",
+          "label": "B3. 3. Separate special education class, separate school, or residential…",
+          "longLabel": "B3. Separate special education class, separate school, or residential facility",
+          "direction": "lower"
+        },
+        {
+          "key": "C",
+          "label": "Home",
+          "longLabel": "C. Home",
+          "direction": "lower"
+        },
+        {
+          "key": "C1",
+          "label": "C1. Home",
+          "longLabel": "C1. Home",
+          "direction": "lower"
+        },
+        {
+          "key": "C2",
+          "label": "C2. Home",
+          "longLabel": "C2. Home",
+          "direction": "lower"
+        },
+        {
+          "key": "C3",
+          "label": "C3. 3. Home",
+          "longLabel": "C3. Home",
+          "direction": "lower"
+        }
+      ],
+      "primaryGroup": "A",
+      "ffys": [
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ]
+    },
+    {
+      "id": "7",
+      "title": "Preschool Outcomes",
+      "short": "Preschool outcomes",
+      "kind": "results",
+      "direction": "higher",
+      "comparability": "state-defined",
+      "note": "States use different assessment tools inside the Child Outcomes Summary process, so outcome percentages reflect the instrument as much as the children.",
+      "groups": [
+        {
+          "key": "A1",
+          "label": "Social-emotional: greater growth",
+          "longLabel": "A1. Of those children who entered or exited the program below age expectations in Outcome A, the percent who substantially increased their rate of growth by the time they turned 6 years of age or exited the program. Calculation:(c+d)/(a+b+c+d) — 15,685 — 18,447",
+          "direction": "higher"
+        },
+        {
+          "key": "A2",
+          "label": "Social-emotional: at age expectations",
+          "longLabel": "A2. The percent of preschool children who were functioning within age expectations in Outcome A by the time they turned 6 years of age or exited the program. Calculation: (d+e)/(a+b+c+d+e) — 14,238 — 18,534",
+          "direction": "higher"
+        },
+        {
+          "key": "B1",
+          "label": "Knowledge and skills: greater growth",
+          "longLabel": "B1. Of those children who entered or exited the program below age expectations in Outcome B, the percent who substantially increased their rate of growth by the time they turned 6 years of age or exited the program. Calculation: (c+d)/(a+b+c+d) — 10,276 — 11,998",
+          "direction": "higher"
+        },
+        {
+          "key": "B2",
+          "label": "Knowledge and skills: at age expectations",
+          "longLabel": "B2. The percent of preschool children who were functioning within age expectations in Outcome B by the time they turned 6 years of age or exited the program. Calculation: (d+e)/(a+b+c+d+e) — 13,819 — 18,093",
+          "direction": "higher"
+        },
+        {
+          "key": "C1",
+          "label": "Actions to meet needs: greater growth",
+          "longLabel": "C1. Of those children who entered or exited the program below age expectations in Outcome C, the percent who substantially increased their rate of growth by the time they turned 6 years of age or exited the program. Calculation: (c+d)/(a+b+c+d) — 15,451 — 18,884",
+          "direction": "higher"
+        },
+        {
+          "key": "C2",
+          "label": "Actions to meet needs: at age expectations",
+          "longLabel": "C2. The percent of preschool children who were functioning within age expectations in Outcome C by the time they turned 6 years of age or exited the program. Calculation: (d+e)/(a+b+c+d+e) — 14,042 — 18,051",
+          "direction": "higher"
+        }
+      ],
+      "primaryGroup": "A1",
+      "ffys": [
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023
+      ]
+    },
+    {
+      "id": "8",
+      "title": "Parent involvement",
+      "short": "Parent involvement",
+      "kind": "results",
+      "direction": "higher",
+      "comparability": "state-defined",
+      "note": "Each state writes its own parent survey, samples differently, and gets very different response rates. Levels are not comparable between states.",
+      "groups": [
+        {
+          "key": "_",
+          "label": "Overall",
+          "longLabel": null,
+          "direction": "higher"
+        }
+      ],
+      "primaryGroup": "_",
+      "ffys": [
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023
+      ]
+    },
+    {
+      "id": "9",
+      "title": "Disproportionate Representation",
+      "short": "Disproportionate representation",
+      "kind": "compliance",
+      "direction": "lower",
+      "comparability": "state-defined",
+      "note": "The share of districts with disproportionate representation caused by inappropriate identification. Each state sets its own methodology, minimum size, and threshold, so 0% can reflect a permissive method rather than an equitable system.",
+      "groups": [
+        {
+          "key": "_",
+          "label": "Overall",
+          "longLabel": null,
+          "direction": "lower"
+        }
+      ],
+      "primaryGroup": "_",
+      "ffys": [
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023
+      ]
+    },
+    {
+      "id": "10",
+      "title": "Disproportionate Representation in Specific Disability Categories",
+      "short": "Disproportionality by category",
+      "kind": "compliance",
+      "direction": "lower",
+      "comparability": "state-defined",
+      "note": "Same state-set methodology caveat as indicator 9, applied to specific disability categories.",
+      "groups": [
+        {
+          "key": "_",
+          "label": "Overall",
+          "longLabel": null,
+          "direction": "lower"
+        }
+      ],
+      "primaryGroup": "_",
+      "ffys": [
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023
+      ]
+    },
+    {
+      "id": "11",
+      "title": "Child Find",
+      "short": "Child find (60-day timeline)",
+      "kind": "compliance",
+      "direction": "higher",
+      "comparability": "mixed",
+      "note": "Percent of children evaluated within 60 days — or within the state's own timeline where it has established one. A federal compliance indicator with a 100% target.",
+      "groups": [
+        {
+          "key": "_",
+          "label": "Overall",
+          "longLabel": null,
+          "direction": "higher"
+        }
+      ],
+      "primaryGroup": "_",
+      "ffys": [
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023
+      ]
+    },
+    {
+      "id": "12",
+      "title": "Early Childhood Transition",
+      "short": "Part C to Part B transition",
+      "kind": "compliance",
+      "direction": "higher",
+      "comparability": "federal",
+      "note": "Federally defined compliance measure with a 100% target: an IEP in place by the child's third birthday. Comparable between states.",
+      "groups": [
+        {
+          "key": "_",
+          "label": "Overall",
+          "longLabel": null,
+          "direction": "higher"
+        }
+      ],
+      "primaryGroup": "_",
+      "ffys": [
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023
+      ]
+    },
+    {
+      "id": "13",
+      "title": "Secondary Transition",
+      "short": "Secondary transition plans",
+      "kind": "compliance",
+      "direction": "higher",
+      "comparability": "federal",
+      "note": "Federally defined compliance measure with a 100% target: IEPs containing coordinated, measurable transition goals and services. Comparable between states.",
+      "groups": [
+        {
+          "key": "_",
+          "label": "Overall",
+          "longLabel": null,
+          "direction": "higher"
+        }
+      ],
+      "primaryGroup": "_",
+      "ffys": [
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023
+      ]
+    },
+    {
+      "id": "14",
+      "title": "Post-School Outcomes",
+      "short": "Post-school outcomes",
+      "kind": "results",
+      "direction": "higher",
+      "comparability": "state-defined",
+      "note": "Built from state-run surveys of school leavers. Response rates and survey methods differ substantially, so levels are not comparable between states.",
+      "groups": [
+        {
+          "key": "A",
+          "label": "Enrolled in higher education",
+          "longLabel": "A. Enrolled in higher education (1)",
+          "direction": "higher"
+        },
+        {
+          "key": "B",
+          "label": "Higher education or competitively employed",
+          "longLabel": "B. Enrolled in higher education or competitively employed within one year of leaving high school (1 +2)",
+          "direction": "higher"
+        },
+        {
+          "key": "C",
+          "label": "Any postsecondary education or employment",
+          "longLabel": "C. Enrolled in higher education, or in some other postsecondary education or training program; or competitively employed or in some other employment (1+2+3+4)",
+          "direction": "higher"
+        }
+      ],
+      "primaryGroup": "C",
+      "ffys": [
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ]
+    },
+    {
+      "id": "15",
+      "title": "Resolution Sessions",
+      "short": "Resolution sessions",
+      "kind": "results",
+      "direction": "higher",
+      "comparability": "federal",
+      "note": "From the federal IDEA Section 618 dispute resolution collection. Comparable between states, though small states have very small denominators.",
+      "groups": [
+        {
+          "key": "_",
+          "label": "Overall",
+          "longLabel": null,
+          "direction": "higher"
+        }
+      ],
+      "primaryGroup": "_",
+      "ffys": [
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023
+      ]
+    },
+    {
+      "id": "16",
+      "title": "Mediation",
+      "short": "Mediation agreements",
+      "kind": "results",
+      "direction": "higher",
+      "comparability": "federal",
+      "note": "From the federal IDEA Section 618 dispute resolution collection. Comparable between states, though small states have very small denominators.",
+      "groups": [
+        {
+          "key": "_",
+          "label": "Overall",
+          "longLabel": null,
+          "direction": "higher"
+        }
+      ],
+      "primaryGroup": "_",
+      "ffys": [
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023
+      ]
+    },
+    {
+      "id": "17",
+      "title": "State Systemic Improvement Plan",
+      "short": "State improvement plan (SSIP)",
+      "kind": null,
+      "direction": "higher",
+      "comparability": "state-defined",
+      "note": "Each state chooses its own State-identified Measurable Result, so this number measures a different thing in every state and must never be ranked across states.",
+      "groups": [
+        {
+          "key": "_",
+          "label": "Overall",
+          "longLabel": null,
+          "direction": "higher"
+        },
+        {
+          "key": "A",
+          "label": "A. 1,535",
+          "longLabel": "A — 1,535 — 1,790",
+          "direction": "higher"
+        },
+        {
+          "key": "B",
+          "label": "B. 1,574",
+          "longLabel": "B — 1,574 — 3,923",
+          "direction": "higher"
+        }
+      ],
+      "primaryGroup": "_",
+      "ffys": [
+        2020,
+        2021,
+        2022,
+        2023
+      ]
+    },
+    {
+      "id": "18",
+      "title": "General Supervision",
+      "short": "General supervision",
+      "kind": "compliance",
+      "direction": "higher",
+      "comparability": "federal",
+      "note": "Federally defined compliance indicator introduced in FFY 2023.",
+      "groups": [
+        {
+          "key": "_",
+          "label": "Overall",
+          "longLabel": null,
+          "direction": "higher"
+        }
+      ],
+      "primaryGroup": "_",
+      "ffys": [
+        2023
+      ]
+    }
+  ],
+  "determinations": [
+    {
+      "code": "AK",
+      "ffy": 2021,
+      "determination": "Needs Assistance",
+      "rdaPercentage": 70.83
+    },
+    {
+      "code": "AK",
+      "ffy": 2022,
+      "determination": "Needs Assistance",
+      "rdaPercentage": 67.22
+    },
+    {
+      "code": "AK",
+      "ffy": 2023,
+      "determination": "Needs Assistance",
+      "rdaPercentage": 62.5
+    },
+    {
+      "code": "AL",
+      "ffy": 2021,
+      "determination": "Meets Requirements",
+      "rdaPercentage": 83.33
+    },
+    {
+      "code": "AL",
+      "ffy": 2022,
+      "determination": "Meets Requirements",
+      "rdaPercentage": 85
+    },
+    {
+      "code": "AL",
+      "ffy": 2023,
+      "determination": "Needs Assistance",
+      "rdaPercentage": 75.91
+    },
+    {
+      "code": "AR",
+      "ffy": 2021,
+      "determination": "Meets Requirements",
+      "rdaPercentage": 80.83
+    },
+    {
+      "code": "AR",
+      "ffy": 2022,
+      "determination": "Needs Assistance",
+      "rdaPercentage": 72.5
+    },
+    {
+      "code": "AR",
+      "ffy": 2023,
+      "determination": "Needs Assistance",
+      "rdaPercentage": 70.91
+    },
+    {
+      "code": "AS",
+      "ffy": 2021,
+      "determination": "Needs Assistance",
+      "rdaPercentage": 74
+    },
+    {
+      "code": "AS",
+      "ffy": 2022,
+      "determination": "Needs Assistance",
+      "rdaPercentage": 86.67
+    },
+    {
+      "code": "AS",
+      "ffy": 2023,
+      "determination": "Needs Assistance",
+      "rdaPercentage": 100
+    },
+    {
+      "code": "AZ",
+      "ffy": 2021,
+      "determination": "Needs Assistance",
+      "rdaPercentage": 69.44
+    },
+    {
+      "code": "AZ",
+      "ffy": 2022,
+      "determination": "Needs Assistance",
+      "rdaPercentage": 75
+    },
+    {
+      "code": "AZ",
+      "ffy": 2023,
+      "determination": "Needs Assistance",
+      "rdaPercentage": 70.68
+    },
+    {
+      "code": "BIE",
+      "ffy": 2021,
+      "determination": "Needs Intervention",
+      "rdaPercentage": 50
+    },
+    {
+      "code": "BIE",
+      "ffy": 2022,
+      "determination": "Needs Intervention",
+      "rdaPercentage": 43.33
+    },
+    {
+      "code": "BIE",
+      "ffy": 2023,
+      "determination": "Needs Intervention",
+      "rdaPercentage": 40
+    },
+    {
+      "code": "CA",
+      "ffy": 2021,
+      "determination": "Needs Assistance",
+      "rdaPercentage": 66.25
+    },
+    {
+      "code": "CA",
+      "ffy": 2022,
+      "determination": "Needs Assistance",
+      "rdaPercentage": 80
+    },
+    {
+      "code": "CA",
+      "ffy": 2023,
+      "determination": "Needs Assistance",
+      "rdaPercentage": 66.82
+    },
+    {
+      "code": "CO",
+      "ffy": 2021,
+      "determination": "Needs Assistance",
+      "rdaPercentage": 70.83
+    },
+    {
+      "code": "CO",
+      "ffy": 2022,
+      "determination": "Needs Assistance",
+      "rdaPercentage": 72.5
+    },
+    {
+      "code": "CO",
+      "ffy": 2023,
+      "determination": "Needs Assistance",
+      "rdaPercentage": 72.95
+    },
+    {
+      "code": "CT",
+      "ffy": 2021,
+      "determination": "Meets Requirements",
+      "rdaPercentage": 89.17
+    },
+    {
+      "code": "CT",
+      "ffy": 2022,
+      "determination": "Meets Requirements",
+      "rdaPercentage": 85
+    },
+    {
+      "code": "CT",
+      "ffy": 2023,
+      "determination": "Meets Requirements",
+      "rdaPercentage": 92.73
+    },
+    {
+      "code": "DC",
+      "ffy": 2021,
+      "determination": "Needs Assistance",
+      "rdaPercentage": 60.42
+    },
+    {
+      "code": "DC",
+      "ffy": 2022,
+      "determination": "Needs Assistance",
+      "rdaPercentage": 60
+    },
+    {
+      "code": "DC",
+      "ffy": 2023,
+      "determination": "Needs Intervention",
+      "rdaPercentage": 56.36
+    },
+    {
+      "code": "DE",
+      "ffy": 2021,
+      "determination": "Needs Assistance",
+      "rdaPercentage": 78.75
+    },
+    {
+      "code": "DE",
+      "ffy": 2022,
+      "determination": "Needs Assistance",
+      "rdaPercentage": 75
+    },
+    {
+      "code": "DE",
+      "ffy": 2023,
+      "determination": "Needs Assistance",
+      "rdaPercentage": 73.18
+    },
+    {
+      "code": "FL",
+      "ffy": 2021,
+      "determination": "Meets Requirements",
+      "rdaPercentage": 89.58
+    },
+    {
+      "code": "FL",
+      "ffy": 2022,
+      "determination": "Meets Requirements",
+      "rdaPercentage": 95
+    },
+    {
+      "code": "FL",
+      "ffy": 2023,
+      "determination": "Needs Assistance",
+      "rdaPercentage": 78.64
+    },
+    {
+      "code": "FM",
+      "ffy": 2021,
+      "determination": "Needs Intervention",
+      "rdaPercentage": 52.5
+    },
+    {
+      "code": "FM",
+      "ffy": 2022,
+      "determination": "Needs Assistance",
+      "rdaPercentage": 60
+    },
+    {
+      "code": "FM",
+      "ffy": 2023,
+      "determination": "Needs Assistance",
+      "rdaPercentage": 60
+    },
+    {
+      "code": "GA",
+      "ffy": 2021,
+      "determination": "Needs Assistance",
+      "rdaPercentage": 78.47
+    },
+    {
+      "code": "GA",
+      "ffy": 2022,
+      "determination": "Meets Requirements",
+      "rdaPercentage": 84.44
+    },
+    {
+      "code": "GA",
+      "ffy": 2023,
+      "determination": "Needs Assistance",
+      "rdaPercentage": 73.18
+    },
+    {
+      "code": "GU",
+      "ffy": 2021,
+      "determination": "Needs Assistance",
+      "rdaPercentage": 65
+    },
+    {
+      "code": "GU",
+      "ffy": 2022,
+      "determination": "Needs Assistance",
+      "rdaPercentage": 75
+    },
+    {
+      "code": "GU",
+      "ffy": 2023,
+      "determination": "Needs Assistance",
+      "rdaPercentage": 73.81
+    },
+    {
+      "code": "HI",
+      "ffy": 2021,
+      "determination": "Needs Assistance",
+      "rdaPercentage": 63.75
+    },
+    {
+      "code": "HI",
+      "ffy": 2022,
+      "determination": "Needs Assistance",
+      "rdaPercentage": 65
+    },
+    {
+      "code": "HI",
+      "ffy": 2023,
+      "determination": "Needs Assistance",
+      "rdaPercentage": 60.68
+    },
+    {
+      "code": "IA",
+      "ffy": 2021,
+      "determination": "Needs Assistance",
+      "rdaPercentage": 72.92
+    },
+    {
+      "code": "IA",
+      "ffy": 2022,
+      "determination": "Needs Assistance",
+      "rdaPercentage": 73.93
+    },
+    {
+      "code": "IA",
+      "ffy": 2023,
+      "determination": "Needs Assistance",
+      "rdaPercentage": 69.72
+    },
+    {
+      "code": "ID",
+      "ffy": 2021,
+      "determination": "Meets Requirements",
+      "rdaPercentage": 81.25
+    },
+    {
+      "code": "ID",
+      "ffy": 2022,
+      "determination": "Needs Assistance",
+      "rdaPercentage": 67.5
+    },
+    {
+      "code": "ID",
+      "ffy": 2023,
+      "determination": "Needs Assistance",
+      "rdaPercentage": 77.5
+    },
+    {
+      "code": "IL",
+      "ffy": 2021,
+      "determination": "Meets Requirements",
+      "rdaPercentage": 80
+    },
+    {
+      "code": "IL",
+      "ffy": 2022,
+      "determination": "Meets Requirements",
+      "rdaPercentage": 95
+    },
+    {
+      "code": "IL",
+      "ffy": 2023,
+      "determination": "Meets Requirements",
+      "rdaPercentage": 85.23
+    },
+    {
+      "code": "IN",
+      "ffy": 2021,
+      "determination": "Meets Requirements",
+      "rdaPercentage": 91.67
+    },
+    {
+      "code": "IN",
+      "ffy": 2022,
+      "determination": "Meets Requirements",
+      "rdaPercentage": 92.5
+    },
+    {
+      "code": "IN",
+      "ffy": 2023,
+      "determination": "Meets Requirements",
+      "rdaPercentage": 86.36
+    },
+    {
+      "code": "KS",
+      "ffy": 2021,
+      "determination": "Meets Requirements",
+      "rdaPercentage": 89.58
+    },
+    {
+      "code": "KS",
+      "ffy": 2022,
+      "determination": "Meets Requirements",
+      "rdaPercentage": 87.5
+    },
+    {
+      "code": "KS",
+      "ffy": 2023,
+      "determination": "Meets Requirements",
+      "rdaPercentage": 87.5
+    },
+    {
+      "code": "KY",
+      "ffy": 2021,
+      "determination": "Meets Requirements",
+      "rdaPercentage": 89.58
+    },
+    {
+      "code": "KY",
+      "ffy": 2022,
+      "determination": "Meets Requirements",
+      "rdaPercentage": 87.5
+    },
+    {
+      "code": "KY",
+      "ffy": 2023,
+      "determination": "Meets Requirements",
+      "rdaPercentage": 92.5
+    },
+    {
+      "code": "LA",
+      "ffy": 2021,
+      "determination": "Needs Assistance",
+      "rdaPercentage": 69.58
+    },
+    {
+      "code": "LA",
+      "ffy": 2022,
+      "determination": "Needs Assistance",
+      "rdaPercentage": 62.5
+    },
+    {
+      "code": "LA",
+      "ffy": 2023,
+      "determination": "Needs Assistance",
+      "rdaPercentage": 77.5
+    },
+    {
+      "code": "MA",
+      "ffy": 2021,
+      "determination": "Meets Requirements",
+      "rdaPercentage": 87.5
+    },
+    {
+      "code": "MA",
+      "ffy": 2022,
+      "determination": "Meets Requirements",
+      "rdaPercentage": 87.5
+    },
+    {
+      "code": "MA",
+      "ffy": 2023,
+      "determination": "Meets Requirements",
+      "rdaPercentage": 86.14
+    },
+    {
+      "code": "MD",
+      "ffy": 2021,
+      "determination": "Needs Assistance",
+      "rdaPercentage": 78.75
+    },
+    {
+      "code": "MD",
+      "ffy": 2022,
+      "determination": "Meets Requirements",
+      "rdaPercentage": 80
+    },
+    {
+      "code": "MD",
+      "ffy": 2023,
+      "determination": "Meets Requirements",
+      "rdaPercentage": 80
+    },
+    {
+      "code": "ME",
+      "ffy": 2021,
+      "determination": "Needs Assistance",
+      "rdaPercentage": 69.44
+    },
+    {
+      "code": "ME",
+      "ffy": 2022,
+      "determination": "Needs Assistance",
+      "rdaPercentage": 58.06
+    },
+    {
+      "code": "ME",
+      "ffy": 2023,
+      "determination": "Needs Assistance",
+      "rdaPercentage": 62.5
+    },
+    {
+      "code": "MH",
+      "ffy": 2021,
+      "determination": "Meets Requirements",
+      "rdaPercentage": 92.5
+    },
+    {
+      "code": "MH",
+      "ffy": 2022,
+      "determination": "Meets Requirements",
+      "rdaPercentage": 100
+    },
+    {
+      "code": "MH",
+      "ffy": 2023,
+      "determination": "Meets Requirements",
+      "rdaPercentage": 80.67
+    },
+    {
+      "code": "MI",
+      "ffy": 2021,
+      "determination": "Needs Assistance",
+      "rdaPercentage": 70.83
+    },
+    {
+      "code": "MI",
+      "ffy": 2022,
+      "determination": "Needs Assistance",
+      "rdaPercentage": 72.5
+    },
+    {
+      "code": "MI",
+      "ffy": 2023,
+      "determination": "Needs Assistance",
+      "rdaPercentage": 72.73
+    },
+    {
+      "code": "MN",
+      "ffy": 2021,
+      "determination": "Meets Requirements",
+      "rdaPercentage": 76.67
+    },
+    {
+      "code": "MN",
+      "ffy": 2022,
+      "determination": "Meets Requirements",
+      "rdaPercentage": 87.5
+    },
+    {
+      "code": "MN",
+      "ffy": 2023,
+      "determination": "Meets Requirements",
+      "rdaPercentage": 88.18
+    },
+    {
+      "code": "MO",
+      "ffy": 2021,
+      "determination": "Meets Requirements",
+      "rdaPercentage": 87.08
+    },
+    {
+      "code": "MO",
+      "ffy": 2022,
+      "determination": "Meets Requirements",
+      "rdaPercentage": 85
+    },
+    {
+      "code": "MO",
+      "ffy": 2023,
+      "determination": "Meets Requirements",
+      "rdaPercentage": 80.68
+    },
+    {
+      "code": "MP",
+      "ffy": 2021,
+      "determination": "Needs Assistance",
+      "rdaPercentage": 84
+    },
+    {
+      "code": "MP",
+      "ffy": 2022,
+      "determination": "Needs Assistance",
+      "rdaPercentage": 80.67
+    },
+    {
+      "code": "MP",
+      "ffy": 2023,
+      "determination": "Needs Assistance",
+      "rdaPercentage": 100
+    },
+    {
+      "code": "MS",
+      "ffy": 2021,
+      "determination": "Needs Assistance",
+      "rdaPercentage": 68.75
+    },
+    {
+      "code": "MS",
+      "ffy": 2022,
+      "determination": "Needs Assistance",
+      "rdaPercentage": 77.5
+    },
+    {
+      "code": "MS",
+      "ffy": 2023,
+      "determination": "Needs Assistance",
+      "rdaPercentage": 78.86
+    },
+    {
+      "code": "MT",
+      "ffy": 2021,
+      "determination": "Needs Assistance",
+      "rdaPercentage": 73.61
+    },
+    {
+      "code": "MT",
+      "ffy": 2022,
+      "determination": "Needs Assistance",
+      "rdaPercentage": 79.17
+    },
+    {
+      "code": "MT",
+      "ffy": 2023,
+      "determination": "Needs Assistance",
+      "rdaPercentage": 65
+    },
+    {
+      "code": "NC",
+      "ffy": 2021,
+      "determination": "Needs Assistance",
+      "rdaPercentage": 68.75
+    },
+    {
+      "code": "NC",
+      "ffy": 2022,
+      "determination": "Needs Assistance",
+      "rdaPercentage": 62.5
+    },
+    {
+      "code": "NC",
+      "ffy": 2023,
+      "determination": "Needs Assistance",
+      "rdaPercentage": 66.59
+    },
+    {
+      "code": "ND",
+      "ffy": 2021,
+      "determination": "Needs Assistance",
+      "rdaPercentage": 74.58
+    },
+    {
+      "code": "ND",
+      "ffy": 2022,
+      "determination": "Needs Assistance",
+      "rdaPercentage": 75
+    },
+    {
+      "code": "ND",
+      "ffy": 2023,
+      "determination": "Meets Requirements",
+      "rdaPercentage": 80
+    },
+    {
+      "code": "NE",
+      "ffy": 2021,
+      "determination": "Meets Requirements",
+      "rdaPercentage": 84.03
+    },
+    {
+      "code": "NE",
+      "ffy": 2022,
+      "determination": "Meets Requirements",
+      "rdaPercentage": 82.5
+    },
+    {
+      "code": "NE",
+      "ffy": 2023,
+      "determination": "Meets Requirements",
+      "rdaPercentage": 85
+    },
+    {
+      "code": "NH",
+      "ffy": 2021,
+      "determination": "Needs Assistance",
+      "rdaPercentage": 76.25
+    },
+    {
+      "code": "NH",
+      "ffy": 2022,
+      "determination": "Needs Assistance",
+      "rdaPercentage": 77.5
+    },
+    {
+      "code": "NH",
+      "ffy": 2023,
+      "determination": "Meets Requirements",
+      "rdaPercentage": 80.68
+    },
+    {
+      "code": "NJ",
+      "ffy": 2021,
+      "determination": "Meets Requirements",
+      "rdaPercentage": 77.08
+    },
+    {
+      "code": "NJ",
+      "ffy": 2022,
+      "determination": "Meets Requirements",
+      "rdaPercentage": 90
+    },
+    {
+      "code": "NJ",
+      "ffy": 2023,
+      "determination": "Meets Requirements",
+      "rdaPercentage": 88.41
+    },
+    {
+      "code": "NM",
+      "ffy": 2021,
+      "determination": "Needs Assistance",
+      "rdaPercentage": 67.5
+    },
+    {
+      "code": "NM",
+      "ffy": 2022,
+      "determination": "Needs Assistance",
+      "rdaPercentage": 70
+    },
+    {
+      "code": "NM",
+      "ffy": 2023,
+      "determination": "Needs Assistance",
+      "rdaPercentage": 65.91
+    },
+    {
+      "code": "NV",
+      "ffy": 2021,
+      "determination": "Needs Assistance",
+      "rdaPercentage": 67.08
+    },
+    {
+      "code": "NV",
+      "ffy": 2022,
+      "determination": "Needs Assistance",
+      "rdaPercentage": 65
+    },
+    {
+      "code": "NV",
+      "ffy": 2023,
+      "determination": "Needs Assistance",
+      "rdaPercentage": 68.64
+    },
+    {
+      "code": "NY",
+      "ffy": 2021,
+      "determination": "Needs Assistance",
+      "rdaPercentage": 60.42
+    },
+    {
+      "code": "NY",
+      "ffy": 2022,
+      "determination": "Needs Assistance",
+      "rdaPercentage": 62.5
+    },
+    {
+      "code": "NY",
+      "ffy": 2023,
+      "determination": "Needs Assistance",
+      "rdaPercentage": 59.32
+    },
+    {
+      "code": "OH",
+      "ffy": 2021,
+      "determination": "Meets Requirements",
+      "rdaPercentage": 81.25
+    },
+    {
+      "code": "OH",
+      "ffy": 2022,
+      "determination": "Needs Assistance",
+      "rdaPercentage": 75
+    },
+    {
+      "code": "OH",
+      "ffy": 2023,
+      "determination": "Meets Requirements",
+      "rdaPercentage": 82.95
+    },
+    {
+      "code": "OK",
+      "ffy": 2021,
+      "determination": "Needs Assistance",
+      "rdaPercentage": 71.67
+    },
+    {
+      "code": "OK",
+      "ffy": 2022,
+      "determination": "Needs Assistance",
+      "rdaPercentage": 77.5
+    },
+    {
+      "code": "OK",
+      "ffy": 2023,
+      "determination": "Needs Assistance",
+      "rdaPercentage": 77.95
+    },
+    {
+      "code": "OR",
+      "ffy": 2021,
+      "determination": "Needs Assistance",
+      "rdaPercentage": 71.67
+    },
+    {
+      "code": "OR",
+      "ffy": 2022,
+      "determination": "Needs Assistance",
+      "rdaPercentage": 64.17
+    },
+    {
+      "code": "OR",
+      "ffy": 2023,
+      "determination": "Needs Assistance",
+      "rdaPercentage": 67.5
+    },
+    {
+      "code": "PA",
+      "ffy": 2021,
+      "determination": "Meets Requirements",
+      "rdaPercentage": 82.5
+    },
+    {
+      "code": "PA",
+      "ffy": 2022,
+      "determination": "Meets Requirements",
+      "rdaPercentage": 82.5
+    },
+    {
+      "code": "PA",
+      "ffy": 2023,
+      "determination": "Meets Requirements",
+      "rdaPercentage": 80.68
+    },
+    {
+      "code": "PR",
+      "ffy": 2021,
+      "determination": "Needs Assistance",
+      "rdaPercentage": 70.63
+    },
+    {
+      "code": "PR",
+      "ffy": 2022,
+      "determination": "Needs Assistance",
+      "rdaPercentage": 71.43
+    },
+    {
+      "code": "PR",
+      "ffy": 2023,
+      "determination": "Needs Assistance",
+      "rdaPercentage": 68.3
+    },
+    {
+      "code": "PW",
+      "ffy": 2021,
+      "determination": "Needs Assistance",
+      "rdaPercentage": 60
+    },
+    {
+      "code": "PW",
+      "ffy": 2022,
+      "determination": "Needs Assistance",
+      "rdaPercentage": 60
+    },
+    {
+      "code": "PW",
+      "ffy": 2023,
+      "determination": "Needs Assistance",
+      "rdaPercentage": 60
+    },
+    {
+      "code": "RI",
+      "ffy": 2021,
+      "determination": "Meets Requirements",
+      "rdaPercentage": 80.83
+    },
+    {
+      "code": "RI",
+      "ffy": 2022,
+      "determination": "Needs Assistance",
+      "rdaPercentage": 67.5
+    },
+    {
+      "code": "RI",
+      "ffy": 2023,
+      "determination": "Needs Assistance",
+      "rdaPercentage": 77.5
+    },
+    {
+      "code": "SC",
+      "ffy": 2021,
+      "determination": "Needs Assistance",
+      "rdaPercentage": 69.58
+    },
+    {
+      "code": "SC",
+      "ffy": 2022,
+      "determination": "Needs Assistance",
+      "rdaPercentage": 67.5
+    },
+    {
+      "code": "SC",
+      "ffy": 2023,
+      "determination": "Needs Assistance",
+      "rdaPercentage": 63.18
+    },
+    {
+      "code": "SD",
+      "ffy": 2021,
+      "determination": "Meets Requirements",
+      "rdaPercentage": 84.03
+    },
+    {
+      "code": "SD",
+      "ffy": 2022,
+      "determination": "Needs Assistance",
+      "rdaPercentage": 73.61
+    },
+    {
+      "code": "SD",
+      "ffy": 2023,
+      "determination": "Needs Assistance",
+      "rdaPercentage": 70
+    },
+    {
+      "code": "TN",
+      "ffy": 2021,
+      "determination": "Needs Assistance",
+      "rdaPercentage": 68.75
+    },
+    {
+      "code": "TN",
+      "ffy": 2022,
+      "determination": "Needs Assistance",
+      "rdaPercentage": 67.5
+    },
+    {
+      "code": "TN",
+      "ffy": 2023,
+      "determination": "Needs Assistance",
+      "rdaPercentage": 69.55
+    },
+    {
+      "code": "TX",
+      "ffy": 2021,
+      "determination": "Needs Assistance",
+      "rdaPercentage": 71.67
+    },
+    {
+      "code": "TX",
+      "ffy": 2022,
+      "determination": "Meets Requirements",
+      "rdaPercentage": 82.5
+    },
+    {
+      "code": "TX",
+      "ffy": 2023,
+      "determination": "Meets Requirements",
+      "rdaPercentage": 82.73
+    },
+    {
+      "code": "UT",
+      "ffy": 2021,
+      "determination": "Needs Assistance",
+      "rdaPercentage": 65.42
+    },
+    {
+      "code": "UT",
+      "ffy": 2022,
+      "determination": "Needs Assistance",
+      "rdaPercentage": 68.89
+    },
+    {
+      "code": "UT",
+      "ffy": 2023,
+      "determination": "Needs Assistance",
+      "rdaPercentage": 68.64
+    },
+    {
+      "code": "VA",
+      "ffy": 2021,
+      "determination": "Needs Assistance",
+      "rdaPercentage": 72.5
+    },
+    {
+      "code": "VA",
+      "ffy": 2022,
+      "determination": "Meets Requirements",
+      "rdaPercentage": 92.5
+    },
+    {
+      "code": "VA",
+      "ffy": 2023,
+      "determination": "Meets Requirements",
+      "rdaPercentage": 85.45
+    },
+    {
+      "code": "VI",
+      "ffy": 2021,
+      "determination": "Needs Assistance",
+      "rdaPercentage": 66.67
+    },
+    {
+      "code": "VI",
+      "ffy": 2022,
+      "determination": "Needs Assistance",
+      "rdaPercentage": 73.33
+    },
+    {
+      "code": "VI",
+      "ffy": 2023,
+      "determination": "Needs Assistance",
+      "rdaPercentage": 80
+    },
+    {
+      "code": "VT",
+      "ffy": 2021,
+      "determination": "Needs Assistance",
+      "rdaPercentage": 69.17
+    },
+    {
+      "code": "VT",
+      "ffy": 2022,
+      "determination": "Needs Assistance",
+      "rdaPercentage": 65
+    },
+    {
+      "code": "VT",
+      "ffy": 2023,
+      "determination": "Needs Assistance",
+      "rdaPercentage": 62.5
+    },
+    {
+      "code": "WA",
+      "ffy": 2021,
+      "determination": "Meets Requirements",
+      "rdaPercentage": 85.42
+    },
+    {
+      "code": "WA",
+      "ffy": 2022,
+      "determination": "Meets Requirements",
+      "rdaPercentage": 82.5
+    },
+    {
+      "code": "WA",
+      "ffy": 2023,
+      "determination": "Needs Assistance",
+      "rdaPercentage": 78.18
+    },
+    {
+      "code": "WI",
+      "ffy": 2021,
+      "determination": "Meets Requirements",
+      "rdaPercentage": 89.58
+    },
+    {
+      "code": "WI",
+      "ffy": 2022,
+      "determination": "Meets Requirements",
+      "rdaPercentage": 87.5
+    },
+    {
+      "code": "WI",
+      "ffy": 2023,
+      "determination": "Meets Requirements",
+      "rdaPercentage": 87.5
+    },
+    {
+      "code": "WV",
+      "ffy": 2021,
+      "determination": "Meets Requirements",
+      "rdaPercentage": 79.86
+    },
+    {
+      "code": "WV",
+      "ffy": 2022,
+      "determination": "Needs Assistance",
+      "rdaPercentage": 74.17
+    },
+    {
+      "code": "WV",
+      "ffy": 2023,
+      "determination": "Needs Assistance",
+      "rdaPercentage": 77.5
+    },
+    {
+      "code": "WY",
+      "ffy": 2021,
+      "determination": "Meets Requirements",
+      "rdaPercentage": 82.92
+    },
+    {
+      "code": "WY",
+      "ffy": 2022,
+      "determination": "Meets Requirements",
+      "rdaPercentage": 84.72
+    },
+    {
+      "code": "WY",
+      "ffy": 2023,
+      "determination": "Meets Requirements",
+      "rdaPercentage": 87.5
+    }
+  ]
+}
