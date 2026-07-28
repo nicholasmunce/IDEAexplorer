@@ -270,8 +270,8 @@ implied by colour.
 
 ## Roadmap — five chunks of work
 
-1. **Hosting & deployment** — Next.js *static export* to **GitHub Pages** via a
-   GitHub Actions build (repo `basePath`, no SSR).
+1. **Hosting & deployment** — Next.js *static export* to **Netlify**
+   (`netlify.toml`); see below.
 2. **Section 618 data expansion & data model** — *foundation, in progress.*
    Built: catalog resolver, 5 collections, all states + national, 2019-2025,
    facts + derived + manifest. Remaining: Assessment parser, CCD-enrollment
@@ -283,8 +283,40 @@ implied by colour.
 5. **Accessibility, trust & shareability** — WCAG AA, methodology/provenance,
    per-chart CSV/JSON export, deep links, SEO.
 
-Decisions locked with the user: Next.js, GitHub Pages, all-states + national
+Decisions locked with the user: Next.js, Netlify, all-states + national
 coverage, data model first.
+
+## Deployment
+
+Hosted on **Netlify** as a static export (`netlify.toml` at the repo root).
+GitHub Pages was the earlier choice; Netlify replaced it because serving from a
+domain root removes the repository-subpath `basePath` the Pages plan needed.
+The `basePath` machinery is still in `next.config.mjs` and `site/lib/href.ts`,
+so moving back or adding a second target costs one environment variable.
+
+| | |
+| --- | --- |
+| Base directory | `site` |
+| Build command | `npm run export` |
+| Publish directory | `out` (relative to the base) |
+| Node | 22 |
+
+Two things to know before changing any of it:
+
+- **The build command cannot be `next build`.** `next.config.mjs` only sets
+  `output: "export"` when `NEXT_EXPORT=true`, because the dev server mishandles
+  dynamic routes under that setting. A plain `next build` writes no `out/` and
+  the deploy fails. `npm run export` sets the variable.
+- **`NEXT_PUBLIC_BASE_PATH` must stay unset on Netlify.** It exists for the
+  subpath case; at a domain root the empty default is correct.
+
+Nothing is fetched at build time — every page is prerendered from the committed
+JSON in `data/` — so the build is hermetic, needs no secrets, and cannot be
+broken by a federal endpoint going down. Measured on the FFY 2019-2023 corpus: a
+clean build takes **27 seconds** for 138 pages, and the deploy is 291 files,
+27 MB uncompressed and roughly 1.9 MB over the wire. The heaviest page
+(`/spp/indicator/7`, which embeds the whole cross-state cube for six
+sub-measures) is 577 KB of HTML that compresses to about 42 KB.
 
 ## Open questions
 

@@ -1,0 +1,37 @@
+# Netlify deployment for the Next.js site in site/.
+#
+# The site is a pure static export — no SSR, no API routes, no image
+# optimization — because every page is prerendered from the committed JSON in
+# data/. Nothing here calls a federal API at build time, so the build is
+# hermetic and needs no secrets.
+
+[build]
+  # Run from site/; `publish` and `command` are resolved relative to this.
+  # (The Netlify UI treats the publish path as repo-relative instead — if you
+  # ever set it there rather than here, write "site/out".)
+  base = "site"
+
+  # MUST be `npm run export`, not `next build`. site/next.config.mjs gates
+  # `output: "export"` behind NEXT_EXPORT=true, because the dev server
+  # mishandles dynamic routes under that setting. A plain `next build` here
+  # produces no out/ directory at all and the deploy fails.
+  command = "npm run export"
+
+  publish = "out"
+
+[build.environment]
+  # The repo root package.json asks for Node >=23, but that is for running the
+  # ingest TypeScript directly (node ingest/*.ts). The site build only needs
+  # Next 14's floor of 18.17. Pinned so builds stay reproducible.
+  NODE_VERSION = "22"
+
+  # NEXT_PUBLIC_BASE_PATH is deliberately unset: it exists to serve the site
+  # from a repository subpath on GitHub Pages. Netlify serves from the domain
+  # root, where the empty default is correct.
+
+# Everything under _next/static is content-hashed, so it can be cached forever.
+# HTML is left on Netlify's default (revalidated) so a redeploy is picked up.
+[[headers]]
+  for = "/_next/static/*"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000, immutable"
