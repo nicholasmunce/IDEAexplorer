@@ -5,6 +5,11 @@ node_modules/
 dist/
 .next/
 out/
+*.tsbuildinfo
+
+# Staged at build time by site/scripts/copy-data.mjs from data/618/derived/.
+# Committing it would mean two copies of the same cube that can drift apart.
+site/public/data/
 
 # Raw, unprocessed source downloads (large; re-fetchable). Normalized data/ IS committed.
 data/raw/

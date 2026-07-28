@@ -7,7 +7,7 @@
  * out by whatever dimensions apply (disability, race, sex, environment, ...).
  */
 
-export type SourceId = "urban-crdc" | "idea-618";
+export type SourceId = "urban-crdc" | "idea-618" | "nces-ccd";
 
 export type GeoLevel = "state" | "district" | "school";
 

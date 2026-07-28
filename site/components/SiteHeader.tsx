@@ -1,48 +1,30 @@
 "use client";
 
-import { usePathname, useRouter } from "next/navigation";
+import { usePathname } from "next/navigation";
 import { href } from "@/lib/href";
-import type { StateRef } from "@/lib/types";
 
 /**
- * Header with the section nav and, on the IDEA 618 pages, a jurisdiction
- * picker. The SPP/APR section carries its own jurisdiction and indicator
- * pickers inside each view, so the header picker would fight them there.
+ * Site identity and the section nav.
+ *
+ * The jurisdiction picker used to live here, which was the problem — sitting in
+ * the header it read as branding, while actually governing every figure on the
+ * page. It now lives in the scope bar directly above the content it controls.
+ * The SPP/APR section keeps its own jurisdiction and indicator pickers inside
+ * each view.
  */
-export function SiteHeader({ states }: { states: StateRef[] }) {
-  const router = useRouter();
+export function SiteHeader() {
   const pathname = usePathname() || "/";
   const inSpp = pathname.includes("/spp");
-  const match = pathname.match(/\/state\/([A-Za-z0-9]+)/);
-  const current = !inSpp && match ? match[1] : "US";
 
   return (
     <header className="site-header">
       <div className="container">
         <div>
-          <h1>Special Education Data Explorer</h1>
+          <h1>
+            <a href={href("/")}>Special Education Data Explorer</a>
+          </h1>
           <p className="tag">U.S. Department of Education · IDEA</p>
         </div>
-        {!inSpp ? (
-          <div className="header-select">
-            <label htmlFor="jurisdiction">Jurisdiction</label>
-            <select
-              id="jurisdiction"
-              value={current}
-              onChange={(e) => {
-                const v = e.target.value;
-                router.push(v === "US" ? "/" : `/state/${v}/`);
-              }}
-            >
-              <option value="US">United States (national)</option>
-              {states.map((s) => (
-                <option key={s.fips} value={s.fips}>
-                  {s.name}
-                </option>
-              ))}
-            </select>
-          </div>
-        ) : null}
       </div>
       <nav className="site-nav" aria-label="Sections">
         <div className="container">

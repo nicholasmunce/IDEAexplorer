@@ -75,6 +75,21 @@ export const DISABILITY_LABELS: Record<string, DisabilityCategory> = {
   "Visual impairment": "visual_impairment",
 };
 
+/**
+ * Educational-environment (LRE) label -> one stable vocabulary.
+ *
+ * The 2018-19 child-count file suffixes school-age settings "Age 6-21" where
+ * every later vintage says "School Age". Left raw, the derive step's
+ * "Total, School Age" lookup misses 2019 entirely and the total-served trend
+ * silently starts a year late — so normalize at parse time, keeping the facts
+ * self-consistent across vintages.
+ */
+export function canonicalEnvironment(raw: string | undefined): string | undefined {
+  const s = (raw ?? "").replace(/\s+/g, " ").trim();
+  if (!s) return undefined;
+  return s.replace(/,\s*Age 6-21$/i, ", School Age");
+}
+
 /** OSEP race/ethnicity label -> normalized slug. */
 export const RACE_LABELS: Record<string, string> = {
   "Hispanic/Latino": "hispanic",
