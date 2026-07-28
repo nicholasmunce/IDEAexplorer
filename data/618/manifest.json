@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-06-16T14:21:42.432Z",
+  "generatedAt": "2026-07-28T01:39:57.349Z",
   "source": "IDEA Section 618 (U.S. Dept. of Education / OSEP), via data.ed.gov",
   "yearsRequested": {
     "from": 2019,
@@ -337,6 +337,39 @@
   "national": {
     "fips": "US",
     "name": "United States"
+  },
+  "enrollment": {
+    "source": "NCES Common Core of Data (CCD) district enrollment, via the Urban Institute API",
+    "years": [
+      {
+        "ideaYear": 2019,
+        "ccdYear": 2018
+      },
+      {
+        "ideaYear": 2020,
+        "ccdYear": 2019
+      },
+      {
+        "ideaYear": 2021,
+        "ccdYear": 2020
+      },
+      {
+        "ideaYear": 2022,
+        "ccdYear": 2021
+      },
+      {
+        "ideaYear": 2023,
+        "ccdYear": 2022
+      },
+      {
+        "ideaYear": 2024,
+        "ccdYear": 2023
+      },
+      {
+        "ideaYear": 2025,
+        "ccdYear": 2024
+      }
+    ]
   },
   "catalog": {
     "child-count-environments": {

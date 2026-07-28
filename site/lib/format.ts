@@ -1,5 +1,7 @@
 /** Display formatting + the slug→label vocabularies the derived data uses. */
 
+import type { MetricUnit } from "./types";
+
 export const fmt = (n: number | null | undefined): string =>
   typeof n === "number" ? Math.round(n).toLocaleString("en-US") : "—";
 
@@ -12,6 +14,35 @@ export const pct = (x: number | null | undefined, digits = 1): string =>
 /** A "2023-24" style school-year label from its spring year. */
 export const schoolYear = (springYear: number): string =>
   `${springYear - 1}–${String(springYear).slice(2)}`;
+
+/**
+ * Format a metric by its unit, so a percentage, a per-1,000 rate, a ratio and a
+ * raw count each read correctly without every call site remembering which is
+ * which. Null renders as an em dash — never as zero.
+ */
+export function formatMetric(value: number | null | undefined, unit: MetricUnit): string {
+  if (typeof value !== "number") return "—";
+  switch (unit) {
+    case "percent":
+      return pct(value);
+    case "rate":
+      return value.toLocaleString("en-US", { maximumFractionDigits: 1 });
+    case "ratio":
+      return value.toLocaleString("en-US", { maximumFractionDigits: 1 });
+    default:
+      return fmt(value);
+  }
+}
+
+/** Signed change between two values of the same metric, for delta badges. */
+export function formatDelta(value: number, against: number, unit: MetricUnit): string {
+  const diff = value - against;
+  const sign = diff > 0 ? "+" : diff < 0 ? "−" : "±";
+  const mag = Math.abs(diff);
+  if (unit === "percent") return `${sign}${(mag * 100).toFixed(1)} pts`;
+  if (unit === "count") return `${sign}${fmt(mag)}`;
+  return `${sign}${mag.toLocaleString("en-US", { maximumFractionDigits: 1 })}`;
+}
 
 export const DISABILITY_NAMES: Record<string, string> = {
   all_students: "All disabilities",

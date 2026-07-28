@@ -4,9 +4,11 @@
   "private": true,
   "description": "Public web app for the IDEA special-education data explorer (Next.js static export).",
   "scripts": {
+    "predev": "node scripts/copy-data.mjs",
     "dev": "next dev",
+    "prebuild": "node scripts/copy-data.mjs",
     "build": "next build",
-    "export": "NEXT_EXPORT=true next build",
+    "export": "NEXT_EXPORT=true npm run build",
     "start": "next start"
   },
   "dependencies": {

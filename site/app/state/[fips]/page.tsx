@@ -1,6 +1,8 @@
 import type { Metadata } from "next";
-import { ProfileView } from "@/components/ProfileView";
+import { Suspense } from "react";
+import { ProfileView, ScopedProfileView } from "@/components/ProfileView";
 import { getManifest, getStateProfile } from "@/lib/data";
+import { defaultScope } from "@/lib/scope";
 
 export const dynamicParams = false;
 
@@ -21,5 +23,12 @@ export function generateMetadata({ params }: { params: { fips: string } }): Meta
 }
 
 export default function StatePage({ params }: { params: { fips: string } }) {
-  return <ProfileView profile={getStateProfile(params.fips)} />;
+  const profile = getStateProfile(params.fips);
+  // The fallback is what gets prerendered into the static HTML: the default
+  // view, latest year, no peers. The client swaps in the URL's scope on mount.
+  return (
+    <Suspense fallback={<ProfileView profile={profile} scope={defaultScope(params.fips)} />}>
+      <ScopedProfileView profile={profile} />
+    </Suspense>
+  );
 }

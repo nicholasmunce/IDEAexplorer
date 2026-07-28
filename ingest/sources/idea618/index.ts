@@ -11,6 +11,7 @@
  */
 
 import {
+  canonicalEnvironment,
   columns,
   cleanHeader,
   classifyCategory,
@@ -79,7 +80,7 @@ const childCount: Idea618Collection = {
       if (!state) continue;
       const disability = DISABILITY_LABELS[(row[DIS] ?? "").trim()];
       if (!disability) continue;
-      const environment = (row[ENV] ?? "").trim() || undefined;
+      const environment = canonicalEnvironment(row[ENV]);
 
       const total = parseCount(row[AGES]);
       if (total.value == null && !total.suppressed) continue; // skip non-school-age rows
